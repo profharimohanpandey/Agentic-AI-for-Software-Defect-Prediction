@@ -3,41 +3,39 @@
 # Agentic AI for Software Defect Prediction: A Critical Survey
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![References: 207](https://img.shields.io/badge/References-207-informational.svg)](#statistics)
-[![Figures: 5](https://img.shields.io/badge/Figures-5-blue.svg)](#figures)
+[![References: 207](https://img.shields.io/badge/References-207-informational.svg)](#-statistics)
 [![Maintained: yes](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](#)
-[![Contributions Welcome](https://img.shields.io/badge/Contributions-welcome-brightgreen.svg)](#contributing)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-welcome-brightgreen.svg)](#-contributing)
 
 </div>
 
 ---
 
 <p align="center">
-  <img src="figures/Figure_05_Reference_Distribution.png" alt="Distribution of the 207 bibliographic entries across the twelve research categories" width="78%" />
+  <img src="figures/Figure_05_Reference_Distribution.png" alt="Distribution of references across the twelve thematic categories" width="78%" />
 </p>
 
-*Distribution of the 207 bibliographic entries across the twelve research categories of the agentic software defect prediction literature, classified according to their principal contributions.*
+*Distribution of the 207 references across the twelve thematic categories. The concentration in prediction and data, representations, and assurance reflects the survey's scope across conventional, neural, and agentic defect prediction.*
 
 ---
 
-Welcome to the **Agentic-AI-for-Software-Defect-Prediction** repository! It is the companion repository for the survey *Agentic AI for Software Defect Prediction: A Critical Survey*. It publishes selected survey figures with reader-oriented descriptions and indexes all **207 references** used in the paper with a direct link (DOI, arXiv, or publisher record).
+Welcome to the **Agentic-AI-for-Software-Defect-Prediction** repository! It is the companion repository for the survey *Agentic AI for Software Defect Prediction: A Critical Survey* and classifies **every citation used in the paper** into twelve thematic categories with a direct link (DOI, arXiv, or publisher record).
 
 The full search and screening protocol is documented in **[METHODOLOGY.md](METHODOLOGY.md)**, so the index can be reproduced or audited end to end.
 
 ## News
 
-- **[December 2026]** Repository launched with selected survey figures, reader descriptions, and the complete reference index.
+- **[December 2026]** Repository launched with selected survey figures, reader descriptions, and the twelve-category classified bibliography.
 
 **Survey:** *Agentic AI for Software Defect Prediction: A Critical Survey* (2026).
 
 #### Authors
-
 [Hari Mohan Pandey](mailto:hpandey@bournemouth.ac.uk) - Department of Computing and Engineering, Bournemouth University, Poole, United Kingdom.
 Marcello Trovati - School of Business, University of Lancashire, Preston, United Kingdom.
 David Windridge - Computer Science Department, Middlesex University, London, United Kingdom.
 Yan Gong - Department of Computing and Engineering, Bournemouth University, Poole, United Kingdom.
 
-Feel free to star and fork this repository to keep up with new references and to propose corrections or additional studies.
+Feel free to star and fork this repository to keep up with new references and to contribute to the community.
 
 ---
 
@@ -116,266 +114,334 @@ Each figure is also available as a vector PDF in [`figures/`](figures/).
 
 | Section | Subsections |
 | ------- | ----------- |
-| [Figures](#figures) | Review roadmap, Three-axis framework, Selection flow, Literature taxonomy, Reference distribution |
-| [Reference index](#reference-index) | Link conventions, all 207 references with resolved links |
-| [Statistics](#statistics) | Reference, figure, and link counts |
-| [Methodology](#methodology) | Protocol, RQs, sources, eligibility, classification |
-| [Contributing](#contributing) | Issues, pull requests, eligibility |
-| [Citation](#citation) | BibTeX entry |
-| [License](#license) | MIT |
+| 📖 [1. Metric Prediction and Optimisation](#1-metric-prediction-and-optimisation) | Metric, Feature selection, Ensemble, Cross-project |
+| 🎛 [2. Datasets, Noise and Labels](#2-datasets-noise-and-labels) | Dataset, Imbalance, Resampling, Noise, Labels |
+| 🏆 [3. Neural, Syntax and Graphs](#3-neural-syntax-and-graphs) | Deep learning, GNN, AST, Transformer |
+| 🧠 [4. Code-Model Foundations](#4-code-model-foundations) | CodeBERT, GraphCodeBERT, CodeT5, Pre-training |
+| 🤖 [5. Post-Training and Prompting](#5-post-training-and-prompting) | Instruction tuning, RLHF, LoRA, Prompting |
+| 🛠 [6. Reasoning, Planning and Memory](#6-reasoning-planning-and-memory) | Chain-of-thought, Agents, Planning, RL |
+| 🏗 [7. Repository Tools and Repair](#7-repository-tools-and-repair) | Fault localisation, Repair, SWE agents, Tools |
+| 🤝 [8. Multi-Agent Coordination](#8-multi-agent-coordination) | Multi-agent, Debate, Collaboration |
+| 🛡 [9. Evaluation and Benchmarks](#9-evaluation-and-benchmarks) | Survey, Benchmark, Validation, Cost |
+| 📊 [10. Security and Privacy](#10-security-and-privacy) | Vulnerability, Prompt injection, Trust, Governance |
+| 🚀 [11. Operational and Domain Workflows](#11-operational-and-domain-workflows) | CI/CD, AIOps, Cloud, Domain workflows |
+| ⚙ [12. Explanation and Governance](#12-explanation-and-governance) | Explainability, SHAP, Trust, Assurance |
+| [Figures](#figures) | Review roadmap, Three-axis framework, Selection flow, Literature taxonomy, Distribution |
 
-> **Link conventions.** `DOI` links resolve through [doi.org](https://doi.org); `arXiv` links point to the abstract page on [arxiv.org](https://arxiv.org); `Paper` links point to the publisher, proceedings, or project record. Entries correspond one-to-one to the survey's bibliography.
-
----
-
-## Reference index
-
-All 207 references indexed in the survey, in bibliography order, with the first author, venue and year, and a direct link. The twelve-category classification is shown in Figure 4 and Figure 5 above.
-
-| # | Key | Title | First author | Venue / Year | Link |
-|---:|---|---|---|---|---|
-| 1 | `palomba2019smell` | Toward a Smell-aware Bug Prediction Model | Palomba | IEEE Transactions on Software Engineering, 2019 | [DOI](https://doi.org/10.1109/TSE.2017.2770122) |
-| 2 | `ali2024enhancing` | Enhancing software defect prediction: a framework with improved feature selection and ensemble machine learning | Ali | PeerJ Computer Science, 2024 | [DOI](https://doi.org/10.7717/peerj-cs.1860) |
-| 3 | `pandey2021imbalance` | Class Imbalance Issue in Software Defect Prediction Models by various Machine Learning Techniques: An Empirical Study | Pandey | 2021 8th International Conference on Smart Computing and Communications (ICSCC), 2021 | [DOI](https://doi.org/10.1109/ICSCC51209.2021.9528170) |
-| 4 | `haldar2024interpretable` | Interpretable Software Defect Prediction from Project Effort and Static Code Metrics | Haldar | Computers, 2024 | [DOI](https://doi.org/10.3390/computers13020052) |
-| 5 | `khleel2024software` | Software defect prediction using a bidirectional LSTM network combined with oversampling techniques | Khleel | Cluster Computing, 2024 | [DOI](https://doi.org/10.1007/s10586-023-04170-z) |
-| 6 | `zeng2021gcn2defect` | GCN2defect : Graph Convolutional Networks for SMOTETomek-based Software Defect Prediction | Zeng | 2021 IEEE 32nd International Symposium on Software Reliability Engineering (ISSRE), 2021 | [DOI](https://doi.org/10.1109/ISSRE52982.2021.00020) |
-| 7 | `song2023clm` | Software Defect Prediction via Code Language Models | Song | 2023 3rd International Conference on Communication Technology and Information Technology (ICCTIT), 2023 | [DOI](https://doi.org/10.1109/ICCTIT60726.2023.10435711) |
-| 8 | `yang2024sweagent` | SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering | Yang | NeurIPS, 2024 | [arXiv](https://arxiv.org/abs/2405.15793v3) |
-| 9 | `wang2025openhands` | OpenHands: An Open Platform for AI Software Developers as Generalist Agents | Wang | International Conference on Learning Representations (ICLR), 2025 | [arXiv](https://arxiv.org/abs/2407.16741v3) |
-| 10 | `feng2020codebert` | CodeBERT: A Pre-Trained Model for Programming and Natural Languages | Feng | Findings of EMNLP, 2020 | [arXiv](https://arxiv.org/abs/2002.08155v4) |
-| 11 | `guo2021graphcodebert` | GraphCodeBERT: Pre-training Code Representations with Data Flow | Guo | ICLR, 2021 | [arXiv](https://arxiv.org/abs/2009.08366v4) |
-| 12 | `wang2021codet5` | CodeT5: Identifier-aware Unified Pre-trained Encoder-Decoder Models for Code Understanding and Generation | Wang | EMNLP, 2021 | [arXiv](https://arxiv.org/abs/2109.00859v1) |
-| 13 | `ouyang2022training` | Training language models to follow instructions with human feedback | Ouyang | NeurIPS, 2022 | [arXiv](https://arxiv.org/abs/2203.02155v1) |
-| 14 | `rafailov2023dpo` | Direct Preference Optimization: Your Language Model is Secretly a Reward Model | Rafailov | NeurIPS, 2023 | [arXiv](https://arxiv.org/abs/2305.18290v3) |
-| 15 | `moher2009prisma` | Preferred Reporting Items for Systematic Reviews and Meta-Analyses: The PRISMA Statement | Moher | PLoS Medicine, 2009 | [DOI](https://doi.org/10.1371/journal.pmed.1000097) |
-| 16 | `page2021prisma` | The PRISMA 2020 statement: an updated guideline for reporting systematic reviews | Page | BMJ, 2021 | [DOI](https://doi.org/10.1136/bmj.n71) |
-| 17 | `snyder2019litreview` | Literature review as a research methodology: An overview and guidelines | Snyder | Journal of Business Research, 2019 | [DOI](https://doi.org/10.1016/j.jbusres.2019.07.039) |
-| 18 | `plaat2025agentic` | Agentic Large Language Models, a Survey | Plaat | Journal of Artificial Intelligence Research, 2025 | [DOI](https://doi.org/10.1613/jair.1.18675) |
-| 19 | `vaswani2017attention` | Attention Is All You Need | Vaswani | NeurIPS, 2017 | [arXiv](https://arxiv.org/abs/1706.03762v7) |
-| 20 | `ye2025software` | Software Defect Prediction Model based on AST and Deep Learning | Ye | Scalable Computing: Practice and Experience, 2025 | [DOI](https://doi.org/10.12694/scpe.v26i5.4910) |
-| 21 | `shen2023edpbgcnn` | EDP-BGCNN: Effective Defect Prediction via BERT-based Graph Convolutional Neural Network | Shen | 2023 IEEE 47th Annual Computers, Software, and Applications Conference (COMPSAC), 2023 | [DOI](https://doi.org/10.1109/COMPSAC57700.2023.00114) |
-| 22 | `huang2024softwaredefect` | Software Defect Prediction Model Based on Syntactic Semantics and Flow Information Features | Huang | 2024 11th International Conference on Dependable Systems and Their Applications (DSA), 2024 | [DOI](https://doi.org/10.1109/DSA63982.2024.00013) |
-| 23 | `zhang2023detectingcondition` | Detecting Condition-Related Bugs with Control Flow Graph Neural Network | Zhang | Proceedings of the 32nd ACM SIGSOFT International Symposium on Software Testing and Analysis, 2023 | [DOI](https://doi.org/10.1145/3597926.3598142) |
-| 24 | `mehrotra2023improvingcross` | Improving Cross-Language Code Clone Detection via Code Representation Learning and Graph Neural Networks | Mehrotra | IEEE Transactions on Software Engineering, 2023 | [DOI](https://doi.org/10.1109/TSE.2023.3311796) |
-| 25 | `kumar2025posttraining` | LLM Post-Training: A Deep Dive into Reasoning Large Language Models | Kumar | arXiv, 2025 | [arXiv](https://arxiv.org/abs/2502.21321v2) |
-| 26 | `hu2022lora` | LoRA: Low-Rank Adaptation of Large Language Models | Hu | ICLR, 2022 | [arXiv](https://arxiv.org/abs/2106.09685v2) |
-| 27 | `wei2022chain` | Chain-of-Thought Prompting Elicits Reasoning in Large Language Models | Wei | NeurIPS, 2022 | [arXiv](https://arxiv.org/abs/2201.11903v6) |
-| 28 | `wang2023selfconsistency` | Self-Consistency Improves Chain of Thought Reasoning in Language Models | Wang | ICLR, 2023 | [arXiv](https://arxiv.org/abs/2203.11171v4) |
-| 29 | `yao2023react` | ReAct: Synergizing Reasoning and Acting in Language Models | Yao | ICLR, 2023 | [arXiv](https://arxiv.org/abs/2210.03629v3) |
-| 30 | `wang2024agents` | A survey on large language model based autonomous agents | Wang | Frontiers of Computer Science, 2024 | [DOI](https://doi.org/10.1007/s11704-024-40231-1) |
-| 31 | `acharya2025agentic` | Agentic AI: Autonomous Intelligence for Complex Goals—A Comprehensive Survey | Acharya | IEEE Access, 2025 | [DOI](https://doi.org/10.1109/ACCESS.2025.3532853) |
-| 32 | `bandi2025rise` | The Rise of Agentic AI: A Review of Definitions, Frameworks, Architectures, Applications, Evaluation Metrics, and Challenges | Bandi | Future Internet, 2025 | [DOI](https://doi.org/10.3390/fi17090404) |
-| 33 | `erukude2025rise` | AGENTIC AI - THE RISE OF AUTONOMOUS INTELLIGENT AGENTS IN THE ERA OF LLMS | Erukude | Indian Journal of Computer Science and Engineering, 2025 | [DOI](https://doi.org/10.21817/indjcse/2025/v16i1/251602024) |
-| 34 | `deshmukh2025survey` | Agentic AI: A Survey of Autonomous Agents, Architectures, and Emerging Applications | Deshmukh | 2025 IEEE 5th International Conference on ICT in Business Industry &amp; Government (ICTBIG), 2025 | [DOI](https://doi.org/10.1109/ICTBIG68706.2025.11323264) |
-| 35 | `thakur2026agents` | Artificial intelligence agents and agentic AI systems: Architectures, capabilities, applications, challenges, and future directions | Thakur | International Journal of Applied Resilience and Sustainability, 2026 | [DOI](https://doi.org/10.70593/10.70593/deepsci.0202030) |
-| 36 | `pachouly2022slr` | A systematic literature review on software defect prediction using artificial intelligence: Datasets, Data Validation Methods, Approaches, and Tools | Pachouly | Engineering Applications of Artificial Intelligence, 2022 | [DOI](https://doi.org/10.1016/j.engappai.2022.104773) |
-| 37 | `li2025learningreview` | A Systematic Review of Learning-Based Software Defect Prediction | Li | Journal of Internet Technology, 2025 | [DOI](https://doi.org/10.70003/160792642025072604009) |
-| 38 | `isong2025ensemble` | Ensemble Learning for Software Defect Prediction: Performance, Practicality and Future Directions | Isong | Journal of Information Systems and Informatics, 2025 | [DOI](https://doi.org/10.51519/journalisi.v7i3.1171) |
-| 39 | `mustaqeem2025bibliographic` | Comprehensive Bibliographic Survey and Forward-Looking Recommendations for Software Defect Prediction: Datasets, Validation Methodologies, Prediction Approaches, and Tools | Mustaqeem | IEEE Access, 2025 | [DOI](https://doi.org/10.1109/ACCESS.2024.3517419) |
-| 40 | `abubakar2025softwaredefect` | SOFTWARE DEFECT PREDICTION MODELS FOR MITIGATING THE RISK OF BUG RECURRENCE IN LINES OF CODES: A SYSTEMATIC REVIEW | Abubakar | FUDMA JOURNAL OF SCIENCES, 2025 | [DOI](https://doi.org/10.33003/fjs-2025-0903-3085) |
-| 41 | `he2024llmmas` | LLM-Based Multi-Agent Systems for Software Engineering: Literature Review, Vision, and the Road Ahead | He | ACM Transactions on Software Engineering and Methodology, 2025 | [DOI](https://doi.org/10.1145/3712003) |
-| 42 | `li2024llmmas` | A survey on LLM-based multi-agent systems: workflow, infrastructure, and challenges | Li | Vicinagearth, 2024 | [DOI](https://doi.org/10.1007/s44336-024-00009-2) |
-| 43 | `pivvadi2025coding` | Coding Agents: A Comprehensive Survey of Automated Bug Fixing Systems and Benchmarks | Puvvadi | 2025 IEEE 14th International Conference on Communication Systems and Network Technologies (CSNT), 2025 | [DOI](https://doi.org/10.1109/CSNT64827.2025.10968728) |
-| 44 | `wang2025agenticprogramming` | AI Agentic Programming: A Survey of Techniques, Challenges, and Opportunities | Wang | arXiv, 2025 | [arXiv](https://arxiv.org/abs/2508.11126v2) |
-| 45 | `roychoudhury2025agentic` | Agentic AI for Software: thoughts from Software Engineering community | Roychoudhury | arXiv, 2025 | [arXiv](https://arxiv.org/abs/2508.17343v4) |
-| 46 | `roychoudhury2026trust` | Agentic AI Software Engineers: Programming with Trust | Roychoudhury | Communications of the ACM, 2026 | [DOI](https://doi.org/10.1145/3769314) |
-| 47 | `kehkashan2026benchmarks` | From benchmarks to deployment: a comprehensive review of agentic AI evaluation | Kehkashan | Artificial Intelligence Review, 2026 | [DOI](https://doi.org/10.1007/s10462-026-11571-0) |
-| 48 | `kodithuwakku2026sqa` | Agentic AI in Software Quality Assurance: A Systematic Review of Methods and Impacts | Kodithuwakku | 6th Student Symposium, Faculty of Computing, General Sir John Kotelawala Defence University, 2026 | [Paper](https://www.researchgate.net/publication/399796709) |
-| 49 | `otoum2026agenticse` | Methods and Techniques of Agentic Software Engineering: A Systematic Literature Review | Otoum | IEEE Access, 2026 | [DOI](https://doi.org/10.1109/ACCESS.2026.3652325) |
-| 50 | `pandey2021empiricalstudy` | An empirical study toward dealing with noise and class imbalance issues in software defect prediction | Pandey | Soft Computing, 2021 | [DOI](https://doi.org/10.1007/s00500-021-06096-3) |
-| 51 | `goyal2025imbalance` | Current Trends in Class Imbalance Learning for Software Defect Prediction | Goyal | IEEE Access, 2025 | [DOI](https://doi.org/10.1109/ACCESS.2025.3532250) |
-| 52 | `li2019improving` | Improving Bug Detection via Context-Based Code Representation Learning and Attention-Based Neural Networks | Li | Proceedings of the ACM on Programming Languages, 2019 | [DOI](https://doi.org/10.1145/3360588) |
-| 53 | `tao2024tlstm` | Cross-Project Defect Prediction Using Transfer Learning with Long Short-Term Memory Networks | Tao | IET Software, 2024 | [DOI](https://doi.org/10.1049/2024/5550801) |
-| 54 | `shehadeh2025gatxai` | Attention-Guided Graph Neural Networks with Adaptive Feature Selection for Explainable Software Defect Prediction | Shehadeh | Statistics, Optimization & Information Computing, 2025 | [DOI](https://doi.org/10.19139/soic-2310-5070-2906) |
-| 55 | `busoniu2008marl` | A Comprehensive Survey of Multiagent Reinforcement Learning | Busoniu | IEEE Transactions on Systems, Man, and Cybernetics, Part C (Applications and Reviews), 2008 | [DOI](https://doi.org/10.1109/TSMCC.2007.913919) |
-| 56 | `karuppiah2025rl` | Reinforcement Learning in Mathematical Decision-Making: Bridging Theory and Applications | Karuppiah | 2025 3rd International Conference on IoT, Communication and Automation Technology (ICICAT), 2025 | [DOI](https://doi.org/10.1109/ICICAT68430.2025.11414662) |
-| 57 | `friston2009active` | Reinforcement Learning or Active Inference? | Friston | PLoS ONE, 2009 | [DOI](https://doi.org/10.1371/journal.pone.0006421) |
-| 58 | `shinn2023reflexion` | Reflexion: Language Agents with Verbal Reinforcement Learning | Shinn | NeurIPS, 2023 | [arXiv](https://arxiv.org/abs/2303.11366v4) |
-| 59 | `das2025hsomlsdp` | HSoMLSDP: A Hybrid Swarm-Optimized Machine Learning Framework for Software Defect Prediction | Das | IEEE Access, 2025 | [DOI](https://doi.org/10.1109/ACCESS.2025.3557532) |
-| 60 | `basgalupp2024experimentalanalys` | An Experimental Analysis on Automated Machine Learning for Software Defect Prediction | Basgalupp | 2024 IEEE Congress on Evolutionary Computation (CEC), 2024 | [DOI](https://doi.org/10.1109/CEC60901.2024.10611946) |
-| 61 | `rianto2025automlhyperparamet` | AutoML-Based Hyperparameter Optimization for Machine Learning Models in Software Defect Prediction | Rianto | 2025 IEEE International Conference on Advanced Information Scientific Development (ICAISD), 2025 | [DOI](https://doi.org/10.1109/ICAISD68166.2025.11385606) |
-| 62 | `wang2023prompttuning` | Prompt Tuning in Code Intelligence: An Experimental Evaluation | Wang | IEEE Transactions on Software Engineering, 2023 | [DOI](https://doi.org/10.1109/TSE.2023.3313881) |
-| 63 | `zhang2025promptkpt` | Research on High-Quality Prompt Engineering for Large Language Models in Software Defect Prediction | Zhang | 2025 International Joint Conference on Neural Networks (IJCNN), 2025 | [DOI](https://doi.org/10.1109/IJCNN64981.2025.11227566) |
-| 64 | `grishina2023earlybird` | The EarlyBIRD Catches the Bug: On Exploiting Early Layers of Encoder Models for More Efficient Code Classification | Grishina | Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering, 2023 | [DOI](https://doi.org/10.1145/3611643.3616304) |
-| 65 | `bhutamapuram2025llmevolving` | LLMs for Defect Prediction in Evolving Datasets: Emerging Results and Future Directions | Bhutamapuram | Proceedings of the 33rd ACM International Conference on the Foundations of Software Engineering, 2025 | [DOI](https://doi.org/10.1145/3696630.3728491) |
-| 66 | `wan2022structural` | What do they capture?: a structural analysis of pre-trained language models for source code | Wan | Proceedings of the 44th International Conference on Software Engineering, 2022 | [DOI](https://doi.org/10.1145/3510003.3510050) |
-| 67 | `liu2024pdbart` | Pre-training by Predicting Program Dependencies for Vulnerability Analysis Tasks | Liu | Proceedings of the IEEE/ACM 46th International Conference on Software Engineering, 2024 | [DOI](https://doi.org/10.1145/3597503.3639142) |
-| 68 | `yeo2026proper` | Project Evolution-aware Prompting of LLMs for Just-in-time Defect Prediction in Edge-cloud Systems | Yeo | Journal of Web Engineering, 2026 | [DOI](https://doi.org/10.13052/jwe1540-9589.2535) |
-| 69 | `nam2025redef` | ReDef: Do Code Language Models Truly Understand Code Changes for Just-in-Time Software Defect Prediction? | Nam | Proceedings of the ACM on Software Engineering, 2026 | [DOI](https://doi.org/10.1145/3808179) |
-| 70 | `mashhadi2023severity` | Method-Level Bug Severity Prediction using Source Code Metrics and LLMs | Mashhadi | 2023 IEEE 34th International Symposium on Software Reliability Engineering (ISSRE), 2023 | [DOI](https://doi.org/10.1109/ISSRE59848.2023.00055) |
-| 71 | `alharbi2026severity` | Bug Severity Prediction: A Comprehensive Review and Preliminary Results Using Pre-Trained Transformers | Alharbi | 2026 5th International Conference on Communication, Computing and Electronics Systems (ICCCES), 2026 | [DOI](https://doi.org/10.1109/ICCCES62661.2026.11436686) |
-| 72 | `dervisoglu2025privacy` | Privacy-Preserving Methods for Bug Severity Prediction | Dervisoglu | Proceedings of the 29th International Conference on Evaluation and Assessment in Software Engineering, 2025 | [DOI](https://doi.org/10.1145/3756681.3757011) |
-| 73 | `jin2026hjb` | Hamilton–Jacobi–Bellman Equations and Reinforcement Learning: A Theoretical Framework and Empirical Study for Dynamic Credit Decision-Making | Jin | Mathematics, 2026 | [DOI](https://doi.org/10.3390/math14112004) |
-| 74 | `elhadi2025bdi` | Integrating BDI Cognitive Intelligence in IIoT: A Framework for Advanced Decision-Making in Manufacturing and Policy Development | Elhadi | International Journal of Advanced Computer Science and Applications, 2025 | [DOI](https://doi.org/10.14569/ijacsa.2025.0160397) |
-| 75 | `qin2024agentfl` | AgentFL: Scaling LLM-based Fault Localization to Project-Level Context | Qin | arXiv, 2024 | [arXiv](https://arxiv.org/abs/2403.16362v2) |
-| 76 | `sepidband2026rgfl` | RGFL: Reasoning Guided Fault Localization for Automated Program Repair Using Large Language Models | Sepidband | arXiv, 2026 | [arXiv](https://arxiv.org/abs/2601.18044v1) |
-| 77 | `guo2024outsidecomfort` | Outside the Comfort Zone: Analysing LLM Capabilities in Software Vulnerability Detection | Guo | Lecture Notes in Computer Science, 2024 | [DOI](https://doi.org/10.1007/978-3-031-70879-4_14) |
-| 78 | `wang2025llmsecurityreview` | Enhancing Software Vulnerability Analysis via Large Language Models: A Systematic Review | Wang | 2025 IEEE 10th International Conference on Data Science in Cyberspace (DSC), 2025 | [DOI](https://doi.org/10.1109/DSC67331.2025.00092) |
-| 79 | `yao2023tree` | Tree of Thoughts: Deliberate Problem Solving with Large Language Models | Yao | NeurIPS, 2023 | [arXiv](https://arxiv.org/abs/2305.10601v2) |
-| 80 | `dai2025feedbackeval` | FeedbackEval: A Benchmark for Evaluating Large Language Models in Feedback-Driven Code Repair Tasks | Dai | arXiv, 2025 | [arXiv](https://arxiv.org/abs/2504.06939v2) |
-| 81 | `shah2026faults` | Characterizing Faults in Agentic AI: A Taxonomy of Types, Symptoms, and Root Causes | Shah | arXiv, 2026 | [arXiv](https://arxiv.org/abs/2603.06847v2) |
-| 82 | `hesamolhokama2025illusion` | From Illusion to Insight: Change-Aware File-Level Software Defect Prediction Using Agentic AI | Hesamolhokama | arXiv, 2025 | [arXiv](https://arxiv.org/abs/2512.23875v1) |
-| 83 | `mehmood2023novel` | A Novel Approach to Improve Software Defect Prediction Accuracy Using Machine Learning | Mehmood | IEEE Access, 2023 | [DOI](https://doi.org/10.1109/ACCESS.2023.3287326) |
-| 84 | `mustaqeem2024enhancing` | Enhancing Software Defect Prediction Through Advanced Machine Learning: Investigating Solutions to Key Limitations of Traditional Techniques | Mustaqeem | 2024 International Conference on Intelligent Systems for Cybersecurity (ISCS), 2024 | [DOI](https://doi.org/10.1109/ISCS61804.2024.10581071) |
-| 85 | `kabir2025software` | Software Defect Prediction Using Traditional Machine Learning and Ensemble Learning Algorithms | Kabir | Smart Wearable Technology, 2025 | [DOI](https://doi.org/10.47852/bonviewSWT52025645) |
-| 86 | `aliIntelligent2024` | Software Defect Prediction Using an Intelligent Ensemble-Based Model | Ali | IEEE Access, 2024 | [DOI](https://doi.org/10.1109/ACCESS.2024.3358201) |
-| 87 | `zhou2024deep` | Deep learning or classical machine learning? An empirical study on line-level software defect prediction | Zhou | Journal of Software: Evolution and Process, 2024 | [DOI](https://doi.org/10.1002/smr.2696) |
-| 88 | `albattah2024empirical` | Software Defect Prediction Based on Machine Learning and Deep Learning Techniques: An Empirical Approach | Albattah | AI, 2024 | [DOI](https://doi.org/10.3390/ai5040086) |
-| 89 | `chen2024desdp` | Software Defect Prediction Approach Based on a Diversity Ensemble Combined With Neural Network | Chen | IEEE Transactions on Reliability, 2024 | [DOI](https://doi.org/10.1109/TR.2024.3356515) |
-| 90 | `andrade2025improvingsoftware` | Improving Software Defect Detection With LSTM-Based Semantic Modeling and Class Imbalance Handling | Andrade | IEEE Open Journal of the Computer Society, 2025 | [DOI](https://doi.org/10.1109/OJCS.2025.3613134) |
-| 91 | `balogun2019performanceanalysi` | Performance Analysis of Feature Selection Methods in Software Defect Prediction: A Search Method Approach | Balogun | Applied Sciences, 2019 | [DOI](https://doi.org/10.3390/APP9132764) |
-| 92 | `sharma2024empiricalanalysis` | An empirical analysis of feature selection techniques for Software Defect Prediction | Sharma | Journal of Autonomous Intelligence, 2024 | [DOI](https://doi.org/10.32629/jai.v7i3.1097) |
-| 93 | `zhu2024micvifautomatic` | MICVIF: an automatic unsupervised feature selection method for software defect prediction | Zhu | 2024 IEEE International Symposium on Parallel and Distributed Processing with Applications (ISPA), 2024 | [DOI](https://doi.org/10.1109/ISPA63168.2024.00198) |
-| 94 | `lamba2017optimalmetrics` | Optimal Metrics Selection for Software Defect Prediction | Lamba | International Journal of Data Mining And Emerging Technologies, 2017 | [DOI](https://doi.org/10.5958/2249-3220.2017.00011.8) |
-| 95 | `nugroho2020metricsfeature` | Metrics Based Feature Selection for Software Defect Prediction | Nugroho | jurnal komputasi, 2020 | [DOI](https://doi.org/10.23960/KOMPUTASI.V8I2.2670) |
-| 96 | `abubakar2022comparisonsfilter` | Comparisons of Filter, Wrapper and Embedded-Based Feature Selection Techniques for Consistency of Software Metrics Analysis | Abubakar | SLU Journal of Science and Technology, 2022 | [DOI](https://doi.org/10.56471/slujst.v4i.238) |
-| 97 | `madeyski2015whichprocess` | Which process metrics can significantly improve defect prediction models? An empirical study | Madeyski | Software Quality Journal, 2015 | [DOI](https://doi.org/10.1007/s11219-014-9241-7) |
-| 98 | `jain2025robustvoting` | A Robust Voting-Based Ensemble Model for Early Software Defect Prediction and Quality Assurance | Ashima Jain | Communications on Applied Nonlinear Analysis, 2025 | [DOI](https://doi.org/10.52783/cana.v32.7193) |
-| 99 | `chen2025mblcpdp` | MBL-CPDP: A Multi-Objective Bilevel Method for Cross-Project Defect Prediction | Chen | IEEE Transactions on Software Engineering, 2025 | [DOI](https://doi.org/10.1109/TSE.2025.3577808) |
-| 100 | `medhunhashini2026greywolf` | Grey Wolf Optimization Enhanced Random Forest Framework for LLM Software Defect Prediction | Medhunhashini | 2026 International Conference on Current Trends in Advanced Computing (ICCTAC), 2026 | [DOI](https://doi.org/10.1109/ICCTAC68277.2026.11524570) |
-| 101 | `huda2018ensembleoversampli` | An Ensemble Oversampling Model for Class Imbalance Problem in Software Defect Prediction | Huda | IEEE Access, 2018 | [DOI](https://doi.org/10.1109/ACCESS.2018.2817572) |
-| 102 | `gong2019tacklingclass` | Tackling Class Imbalance Problem in Software Defect Prediction Through Cluster-Based Over-Sampling With Filtering | Gong | IEEE Access, 2019 | [DOI](https://doi.org/10.1109/ACCESS.2019.2945858) |
-| 103 | `malhotra2021supportvector` | Support Vector based Oversampling Technique for Handling Class Imbalance in Software Defect Prediction | Malhotra | 2021 11th International Conference on Cloud Computing, Data Science & Engineering (Confluence), 2021 | [DOI](https://doi.org/10.1109/confluence51648.2021.9377068) |
-| 104 | `chinnathambi2021geneticalgorithm` | Genetic algorithm-based oversampling approach to prune the class imbalance issue in software defect prediction | Arun | Soft Computing, 2022 | [DOI](https://doi.org/10.1007/s00500-021-06112-6) |
-| 105 | `taskeen2024adaptivesynthetic` | An adaptive synthetic sampling and batch generation-oriented hybrid approach for addressing class imbalance problem in software defect prediction | Taskeen | Soft Computing, 2024 | [DOI](https://doi.org/10.1007/s00500-024-10378-x) |
-| 106 | `bashir2025ablsmote` | ABL-SMOTE: A Novel Resampling Method by Handling Noisy and Borderline Challenge for Imbalanced Dataset for Software Defect Prediction | Bashir | IEEE Access, 2025 | [DOI](https://doi.org/10.1109/ACCESS.2025.3564183) |
-| 107 | `suryadi2019integrationfeature` | Integration of Feature Selection with Data Level Approach for Software Defect Prediction | Suryadi | SinkrOn, 2019 | [DOI](https://doi.org/10.33395/sinkron.v4i1.10137) |
-| 108 | `bashir2020novelfeature` | A Novel Feature Selection Method Based on Maximum Likelihood Logistic Regression for Imbalanced Learning in Software Defect Prediction | Bashir | The International Arab Journal of Information Technology, 2020 | [DOI](https://doi.org/10.34028/iajit/17/5/5) |
-| 109 | `pribadi2024threestep` | A three-step combination strategy for addressing outliers and class imbalance in software defect prediction | Rizky Pribadi | IAES International Journal of Artificial Intelligence (IJ-AI), 2024 | [DOI](https://doi.org/10.11591/ijai.v13.i3.pp2987-2998) |
-| 110 | `febrian2025hybridfeature` | Hybrid Feature Selection and Balancing Data Approach for Improved Software Defect Prediction | Febrian | Indonesian Journal of Electronics, Electromedical Engineering, and Medical Informatics, 2025 | [DOI](https://doi.org/10.35882/ijeeemi.v7i2.67) |
-| 111 | `yusuf2025integratingadaptiv` | Integrating Adaptive Sampling with Ensembles Model for Software Defect Prediction | Yusuf | Kinetik: Game Technology, Information System, Computer Network, Computing, Electronics, and Control, 2025 | [DOI](https://doi.org/10.22219/kinetik.v10i2.2191) |
-| 112 | `yan2026scarcmb` | SCAR-CMB: A Class-Reweighted and Interaction-Aware Feature Selection Method for Imbalanced Software Defect Prediction | Yan | Information, 2026 | [DOI](https://doi.org/10.3390/info17070658) |
-| 113 | `nasiri2024surveyhandling` | A Survey on Handling Imbalance Data on Software Defect Prediction | Nasiri | 2024 8th International Conference on Information Technology, Information Systems and Electrical Engineering (ICITISEE), 2024 | [DOI](https://doi.org/10.1109/ICITISEE63424.2024.10730271) |
-| 114 | `abdulhamid2024reviewcluster` | A Review Of Cluster Under-Sampling In Unbalanced Dataset As A Methods For Improving Software Defect Prediction | Sani | Journal of Applied Sciences, Information and Computing, 2023 | [DOI](https://doi.org/10.59568/JASIC-2023-4-2-03) |
-| 115 | `alamri2026evaluatingsmote` | Evaluating SMOTE-based Class Imbalance Handling in Software Defect Prediction | Alamri | Journal of Advances in Mathematics and Computer Science, 2026 | [DOI](https://doi.org/10.9734/jamcs/2026/v41i62161) |
-| 116 | `iqbal2019performanceanalysi` | Performance Analysis of Resampling Techniques on Class Imbalance Issue in Software Defect Prediction | Iqbal | International Journal of Information Technology and Computer Science, 2019 | [DOI](https://doi.org/10.5815/ijitcs.2019.11.05) |
-| 117 | `frieyadie2023surveyfeature` | A Survey on Feature Selection in Imbalanced Data for Software Defect Prediction | Frieyadie | 2023 Eighth International Conference on Informatics and Computing (ICIC), 2023 | [DOI](https://doi.org/10.1109/ICIC60109.2023.10382016) |
-| 118 | `frieyadie2024improvingsoftware` | Improving Software Defect Prediction Performance through Effective Forward Selection Method with Linear Regression for Handling Class Imbalance | Frieyadie | 2024 International Conference on Information Technology Research and Innovation (ICITRI), 2024 | [DOI](https://doi.org/10.1109/ICITRI62858.2024.10699214) |
-| 119 | `jadhav2025autoint` | Enhancing the Software Defect Prediction using AutoInt | Jadhav | 2025 IEEE International Conference on Big Data and Smart Computing (BigComp), 2025 | [DOI](https://doi.org/10.1109/BigComp64353.2025.00029) |
-| 120 | `sahatiya2025transformer` | Transformer-Based Framework for Enhancing Software Defect Prediction: Integration with LSTM and Hybrid Learning | Sahatiya | Journal of Information Systems Engineering and Management, 2025 | [DOI](https://doi.org/10.52783/jisem.v10i38s.6837) |
-| 121 | `guo2025gcbast` | GCB-AST: A Software Defect Prediction Method Based on GraphCodeBert Feature Extraction | Guo | 2025 IEEE 6th International Seminar on Artificial Intelligence, Networking and Information Technology (AINIT), 2025 | [DOI](https://doi.org/10.1109/AINIT65432.2025.11035199) |
-| 122 | `uranakar2025towardsreliable` | Towards Reliable Software: Effective Defect Prediction Using Graph-Based and Neural Network Approaches | Uranakar | 2025 2nd International Conference on Intelligent Algorithms for Computational Intelligence Systems (IACIS), 2025 | [DOI](https://doi.org/10.1109/IACIS65746.2025.11211174) |
-| 123 | `ps2025hybriddeep` | Hybrid deep learning approach for software defect prediction: Diffusion kernel attention and gudermannian networks | P.S | Information Development, 2025 | [DOI](https://doi.org/10.1177/02666669251342553) |
-| 124 | `massoudi2021softwaredefect` | Software Defect Prediction using Dimensionality Reduction and Deep Learning | Massoudi | 2021 Third International Conference on Intelligent Communication Technologies and Virtual Mobile Networks (ICICV), 2021 | [DOI](https://doi.org/10.1109/ICICV50876.2021.9388622) |
-| 125 | `barma2025softwaredefect` | Software Defect Prediction Using Adaptive Differential Evolution-based Quantum Variational Autoencoder-Transformer (ADE-QVAET) Model | Barma | 2025 IEEE International Conference on Data and Software Engineering (ICoDSE), 2025 | [DOI](https://doi.org/10.1109/ICoDSE68111.2025.11351761) |
-| 126 | `nadim2024quantumvs` | Quantum Vs. Classical Machine Learning Algorithms for Software Defect Prediction: Challenges and Opportunities | Nadim | 2025 IEEE/ACM International Workshop on Quantum Software Engineering (Q-SE), 2025 | [DOI](https://doi.org/10.1109/Q-SE66736.2025.00012) |
-| 127 | `uddin2026softwaredefect` | Software Defect Prediction With Quantum-Inspired Feature Selection | Uddin | Applied Computational Intelligence and Soft Computing, 2026 | [DOI](https://doi.org/10.1155/acis/8864479) |
-| 128 | `aamina2025bug` | Evaluating Multi-Agent AI Systems for Automated Bug Detection and Code Refactoring | Aamina | International Journal for Research in Applied Science and Engineering Technology, 2025 | [DOI](https://doi.org/10.22214/ijraset.2025.74423) |
-| 129 | `joshi2025testing` | Architecting Agentic AI for Modern Software Testing: Capabilities, Foundations, and a Proposed Scalable Multi-Agent System for Automated Test Generation | Joshi | Journal of Information Systems Engineering and Management, 2025 | [DOI](https://doi.org/10.52783/jisem.v10i52s.10768) |
-| 130 | `grishina2025seid` | Fully Autonomous Programming Using Iterative Multi-Agent Debugging with Large Language Models | Grishina | ACM Transactions on Evolutionary Learning and Optimization, 2025 | [DOI](https://doi.org/10.1145/3719351) |
-| 131 | `sree2026autonomous` | Development of an Autonomous Agent for Iterative Code Generation and Automated Debugging | Sree | International Journal for Research in Applied Science and Engineering Technology, 2026 | [DOI](https://doi.org/10.22214/ijraset.2026.79218) |
-| 132 | `imran2026empiricalinvestiga` | An Empirical Investigation on the Use of Large Language Models for Performance Bug Detection | Imran | 2026 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER), 2026 | [DOI](https://doi.org/10.1109/SANER67736.2026.00044) |
-| 133 | `schapire1998boosting` | Boosting the Margin: A New Explanation for the Effectiveness of Voting Methods | Schapire | The Annals of Statistics, 1998 | [DOI](https://doi.org/10.1214/aos/1024691352) |
-| 134 | `emmert2020introductory` | An Introductory Review of Deep Learning for Prediction Models With Big Data | Emmert-Streib | Frontiers in Artificial Intelligence, 2020 | [DOI](https://doi.org/10.3389/frai.2020.00004) |
-| 135 | `suham2025qlearning` | Q-Learning-Based Feature Selection for Software Defect Prediction | Ibrahim | Al-Iraqia Journal for Scientific Engineering Research, 2025 | [DOI](https://doi.org/10.58564/ijser.4.3.2025.320) |
-| 136 | `singh2026featureselection` | Feature Selection and Dimensionality Reduction for Software Defect Prediction Using Hybrid Ensemble Learning | Singh | 2026 World Conference on Computational Science and Technology (WcCST), 2026 | [DOI](https://doi.org/10.1109/WcCST67302.2026.11496268) |
-| 137 | `kamil2025dynamicdecay` | Dynamic Decay Adjustment in Radial Basis Function Networks: Does It Improve Software Defect Prediction? | Kamil | International Journal of Electronics and Communications Systems, 2025 | [DOI](https://doi.org/10.24042/ijecs.v5i2.29288) |
-| 138 | `wang2025csHLQ` | Cost-Sensitive Hypergraph Learning With Structure Quality Preservation for IoT Software Defect Prediction | Wang | IEEE Open Journal of the Communications Society, 2025 | [DOI](https://doi.org/10.1109/OJCOMS.2024.3514774) |
-| 139 | `tunkel2021cost` | Exploring the relationship between performance metrics and cost saving potential of defect prediction models | Tunkel | Empirical Software Engineering, 2022 | [DOI](https://doi.org/10.1007/s10664-022-10224-4) |
-| 140 | `anitha2026iasp` | Intelligent Language Systems in Autonomous Software Engineering Pipelines | Raja | Journal of Information Systems Engineering and Management, 2026 | [DOI](https://doi.org/10.52783/jisem.v11i1s.14140) |
-| 141 | `aluri2025enterprise` | Agentic AI Frameworks for Autonomous Enterprise Software Development Workflows | Aluri | International Journal of AI, BigData, Computational and Management Studies, 2025 | [DOI](https://doi.org/10.63282/3050-9416.ijaibdcms-v6i1p122) |
-| 142 | `li2025swe` | SWE-Debate: Competitive Multi-Agent Debate for Software Issue Resolution | Li | arXiv, 2025 | [arXiv](https://arxiv.org/abs/2507.23348v1) |
-| 143 | `schick2023toolformer` | Toolformer: Language Models Can Teach Themselves to Use Tools | Schick | NeurIPS, 2023 | [arXiv](https://arxiv.org/abs/2302.04761v1) |
-| 144 | `qin2025code` | Let the Code Speak: Incorporating Program Dynamic State for Better Method-Level Fault Localization | Qin | 2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE), 2025 | [DOI](https://doi.org/10.1109/ASE63991.2025.00072) |
-| 145 | `debenedetti2024agentdojo` | AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents | Debenedetti | NeurIPS, 2024 | [arXiv](https://arxiv.org/abs/2406.13352v3) |
-| 146 | `velumani2025cloudnative` | Cloud-Native Software Defect Prediction: Leveraging Machine Learning Models in Scalable CI/CD Pipelines | Velumani | 2025 6th International Conference on Electronics and Sustainable Communication Systems (ICESC), 2025 | [DOI](https://doi.org/10.1109/ICESC65114.2025.11212348) |
-| 147 | `subramanian2024observability` | Integrating Observability, Defect Prediction, and Decision Intelligence for Reliable AI-Driven Software Systems | Subramanian | American International Journal of Computer Science and Technology, 2024 | [DOI](https://doi.org/10.63282/3117-5481/aijcst-v6i6p108) |
-| 148 | `mittamidi2024observability` | An Automated AI-Driven Monitoring and Observability Framework for Cloud-Based Data Pipelines by Software Defect Prediction Research | Mittamidi | International Journal of Multidisciplinary Evolutionary Research, 2024 | [DOI](https://doi.org/10.54660/ijmer.2024.5.1.109-112) |
-| 149 | `perla2025cicd` | An AI-Augmented Framework for Continuous Quality in CI/CD Pipelines | Perla | Journal of Computer Science and Technology Studies, 2025 | [DOI](https://doi.org/10.32996/jcsts.2025.7.10.47) |
-| 150 | `cemri2025mast` | Why Do Multi-Agent LLM Systems Fail? | Cemri | arXiv, 2025 | [arXiv](https://arxiv.org/abs/2503.13657v3) |
-| 151 | `pati2025survey` | Agentic AI: A Comprehensive Survey of Technologies, Applications, and Societal Implications | Pati | IEEE Access, 2025 | [DOI](https://doi.org/10.1109/ACCESS.2025.3585609) |
-| 152 | `prasad2025trustworthy` | Architecting Agentic AI Systems: Product and System Design Patterns for Trustworthy Autonomous Decision-Making | Prasad | International Journal of Computational and Experimental Science and Engineering, 2025 | [DOI](https://doi.org/10.22399/ijcesen.5064) |
-| 153 | `wang2025mi9` | MI9: An Integrated Runtime Governance Framework for Agentic AI | Wang | arXiv, 2025 | [arXiv](https://arxiv.org/abs/2508.03858v4) |
-| 154 | `zhang2026sgagent` | SGAgent: Suggestion-Guided LLM-Based Multi-Agent Framework for Repository-Level Software Repair | Zhang | ACM Transactions on Software Engineering and Methodology; arXiv:2602.23647v2, 2026 | [arXiv](https://arxiv.org/abs/2602.23647v2) |
-| 155 | `meng2024empirical` | An Empirical Study on LLM-based Agents for Automated Bug Fixing | Meng | arXiv, 2024 | [arXiv](https://arxiv.org/abs/2411.10213v2) |
-| 156 | `pan2025review` | Review of Large Language Model-Based Software Fault Localization Techniques | Pan | 2025 12th International Conference on Dependable Systems and Their Applications (DSA), 2025 | [DOI](https://doi.org/10.1109/DSA66321.2025.00021) |
-| 157 | `taheri2025domaintailored` | Domain Tailored Large Language Models for Log Mask Prediction in Cellular Network Diagnostics | Taheri | IEEE Transactions on Network and Service Management, 2025 | [DOI](https://doi.org/10.1109/TNSM.2025.3541384) |
-| 158 | `nithin2023continuous` | Enhancing the Automotive Software Test Environment Using Continuous Integration and Validation Pipeline | Nithin | 2023 Innovations in Power and Advanced Computing Technologies (i-PACT), 2023 | [DOI](https://doi.org/10.1109/i-PACT58649.2023.10434454) |
-| 159 | `althiban2025automatedmodels` | Automated Models for Predicting Software Defects in Hybrid Message Passing Interface (MPI) and Open Multi-Processing (OpenMP) Parallel Programs Using Deep Learning | Saad Althiban | IEEE Access, 2025 | [DOI](https://doi.org/10.1109/ACCESS.2025.3559807) |
-| 160 | `gunda2025banking` | Predictive Validation of Banking APIs and Transaction Workflows Using Machine Learning-Based Defect Detection Model | Gunda | International Journal of Artificial Intelligence, Data Science, and Machine Learning, 2025 | [DOI](https://doi.org/10.63282/3050-9262.ijaidsml-v6i1p133) |
-| 161 | `rama2026agenticaiops` | Agentic AIOps for Cloud-Native Enterprise Systems: A Governance-Centered Framework for Software Reliability, Security, and Deployment Optimization | Rama | International Journal of AI, BigData, Computational and Management Studies, 2026 | [DOI](https://doi.org/10.63282/3050-9416.ijaibdcms-v7i1p147) |
-| 162 | `brahmandam2025aiaugmented` | AI-Augmented DevOps: Autonomous Software Delivery with Large Language Models | Brahmandam | International Journal of Innovative Research in Engineering & Multidisciplinary Physical Sciences, 2025 | [DOI](https://doi.org/10.37082/ijirmps.v13.i3.232448) |
-| 163 | `akter2025aitesting` | An Intelligent Framework for Automated Software Testing Using Artificial Intelligence Techniques | Akter | International Journal of Multidisciplinary Futuristic Development, 2025 | [DOI](https://doi.org/10.54660/ijmfd.2025.6.1.98-104) |
-| 164 | `hassan2025aidriven` | AI driven defect prediction and automated refactoring framework for large scale software systems | Hassan | International Journal of Science and Research Archive, 2025 | [DOI](https://doi.org/10.30574/ijsra.2025.17.2.3098) |
-| 165 | `ganesan2025advanceddeep` | Advanced Deep Learning Models for Cloud-Based Bug Tracking and Software Defect Prediction: Integrating Transformer | Ganesan | International Journal of Multidisciplinary and Current Research, 2025 | [DOI](https://doi.org/10.14741/ijmcr/v.12.6.4) |
-| 166 | `wicaksono2025agile` | Enhancing Agile Defect Prediction with Optimized Machine Learning and Feature Selection | Wicaksono | Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi), 2025 | [DOI](https://doi.org/10.29207/resti.v9i4.6713) |
-| 167 | `wang2022bugpre` | BugPre: an intelligent software version-to-version bug prediction system using graph convolutional neural networks | Wang | Complex & Intelligent Systems, 2023 | [DOI](https://doi.org/10.1007/s40747-022-00848-w) |
-| 168 | `stradowski2024costsbenefits` | Costs and Benefits of Machine Learning Software Defect Prediction: Industrial Case Study | Stradowski | Companion Proceedings of the 32nd ACM International Conference on the Foundations of Software Engineering, 2024 | [DOI](https://doi.org/10.1145/3663529.3663831) |
-| 169 | `iqbal2019nasa` | Performance Analysis of Machine Learning Techniques on Software Defect Prediction using NASA Datasets | Iqbal | International Journal of Advanced Computer Science and Applications, 2019 | [DOI](https://doi.org/10.14569/ijacsa.2019.0100538) |
-| 170 | `zhang2025issues` | Investigation and Research on Several Key Issues of Software Defect Prediction | Zhang | IET Software, 2025 | [DOI](https://doi.org/10.1049/sfw2/6615496) |
-| 171 | `jimenez2024swebench` | SWE-bench: Can Language Models Resolve Real-World GitHub Issues? | Jimenez | ICLR, 2024 | [arXiv](https://arxiv.org/abs/2310.06770v3) |
-| 172 | `nadim2022utilizingsource` | Utilizing source code syntax patterns to detect bug inducing commits using machine learning models | Nadim | Software Quality Journal, 2023 | [DOI](https://doi.org/10.1007/s11219-022-09611-3) |
-| 173 | `shi2023noisy` | Improving Software Defect Prediction in Noisy Imbalanced Datasets | Shi | Applied Sciences, 2023 | [DOI](https://doi.org/10.3390/app131810466) |
-| 174 | `bommi2023standardbaseline` | A Standard Baseline for Software Defect Prediction: Using Machine Learning and Explainable AI | Bommi | 2023 IEEE 47th Annual Computers, Software, and Applications Conference (COMPSAC), 2023 | [DOI](https://doi.org/10.1109/COMPSAC57700.2023.00278) |
-| 175 | `chen2025empiricalcompariso` | An empirical comparison of data transformation techniques for clustering-based unsupervised software defect prediction | Chen | 2025 32nd Asia-Pacific Software Engineering Conference (APSEC), 2025 | [DOI](https://doi.org/10.1109/APSEC66846.2025.00050) |
-| 176 | `mohandas2024leveragingmachine` | Leveraging Machine Learning for Enhanced Software Defect Prediction and Quality Assurance: A Comparative Analysis | Mohandas | 2024 International Conference on Computing and Intelligent Reality Technologies (ICCIRT), 2024 | [DOI](https://doi.org/10.1109/ICCIRT59484.2024.10921974) |
-| 177 | `choudhury2024frameworkdevelopin` | A Framework for Developing Correct Software Programs through Software Defect Prediction and Elimination using Machine Learning Models | Choudhury | International Journal for Research in Applied Science and Engineering Technology, 2024 | [DOI](https://doi.org/10.22214/ijraset.2024.64162) |
-| 178 | `parashar2025optimumaccuracy` | Optimum Accuracy of Software Defect Prediction using Machine Learning Technique | Parashar | 2025 International Conference on Emerging Systems and Intelligent Computing (ESIC), 2025 | [DOI](https://doi.org/10.1109/ESIC64052.2025.10962634) |
-| 179 | `harsh2025comparativestudy` | Comparative Study of Machine Learning Based Defect Prediction Models for Python Software | Harsh | 2025 6th International Conference on Inventive Research in Computing Applications (ICIRCA), 2025 | [DOI](https://doi.org/10.1109/ICIRCA65293.2025.11089647) |
-| 180 | `sharma2025realtime` | Real-Time Cross-Project Software Fault Prediction using Transfer Learning, Online Learning and Auto ML | Sharma | 2025 Modern Electronics Devices and Intelligent Communication Systems (MEDCOM), 2025 | [DOI](https://doi.org/10.1109/medcom67532.2025.11405416) |
-| 181 | `zhou2024softwaredefect` | A Software Defect Prediction Approach based on Machine Learning | Zhou | 2024 IEEE 7th Advanced Information Technology, Electronic and Automation Control Conference (IAEAC), 2024 | [DOI](https://doi.org/10.1109/IAEAC59436.2024.10503608) |
-| 182 | `lavazza2026effortroc` | Effort-aware ROC Curves: a Comprehensive Approach to the Evaluation of Software Defect Prediction Models | Lavazza | ACM Transactions on Software Engineering and Methodology, 2026 | [DOI](https://doi.org/10.1145/3821214) |
-| 183 | `adejumo2025explainingcode` | Explaining Code Risk in OSS: Towards LLM-Generated Fault Prediction Interpretations | Adejumo | 2025 40th IEEE/ACM International Conference on Automated Software Engineering Workshops (ASEW), 2025 | [DOI](https://doi.org/10.1109/ASEW67777.2025.00046) |
-| 184 | `gezici2025explainable` | Explainable AI Framework for Software Defect Prediction | Gezici Gecer | Journal of Software: Evolution and Process, 2025 | [DOI](https://doi.org/10.1002/smr.70018) |
-| 185 | `asal2024shaplime` | Enhancing Software Defect Prediction through Explainable AI: Integrating SHAP and LIME in a Voting Classifier Framework | Asal | 2024 8th International Artificial Intelligence and Data Processing Symposium (IDAP), 2024 | [DOI](https://doi.org/10.1109/IDAP64064.2024.10710700) |
-| 186 | `gezici2022gbxai` | Explainable AI for Software Defect Prediction with Gradient Boosting Classifier | Gezici | 2022 7th International Conference on Computer Science and Engineering (UBMK), 2022 | [DOI](https://doi.org/10.1109/UBMK55850.2022.9919490) |
-| 187 | `mustaqeem2024spamxai` | A trustworthy hybrid model for transparent software defect prediction: SPAM-XAI | Mustaqeem | PLOS ONE, 2024 | [DOI](https://doi.org/10.1371/journal.pone.0307112) |
-| 188 | `kartika2026borutashap` | Comparative Performance Evaluation of Linear, Bagging, and Boosting Models Using BorutaSHAP for Software Defect Prediction on NASA MDP Datasets | Kartika | Jurnal Teknik Informatika (Jutif), 2026 | [DOI](https://doi.org/10.52436/1.jutif.2025.6.6.5393) |
-| 189 | `kamei2013jit` | A large-scale empirical study of just-in-time quality assurance | Kamei | IEEE Transactions on Software Engineering, 2013 | [DOI](https://doi.org/10.1109/TSE.2012.70) |
-| 190 | `shepperd2013dataquality` | Data Quality: Some Comments on the NASA Software Defect Datasets | Shepperd | IEEE Transactions on Software Engineering, 2013 | [DOI](https://doi.org/10.1109/TSE.2013.11) |
-| 191 | `mcintosh2018moving` | Are Fix-Inducing Changes a Moving Target? A Longitudinal Case Study of Just-In-Time Defect Prediction | McIntosh | IEEE Transactions on Software Engineering, 2018 | [DOI](https://doi.org/10.1109/TSE.2017.2693980) |
-| 192 | `xia2025agentless` | Agentless: Demystifying LLM-based Software Engineering Agents | Xia | arXiv, 2024 | [arXiv](https://arxiv.org/abs/2407.01489v2) |
-| 193 | `yang2025swesmith` | SWE-smith: Scaling Data for Software Engineering Agents | Yang | arXiv, 2025 | [arXiv](https://arxiv.org/abs/2504.21798v2) |
-| 194 | `deng2025swebenchpro` | SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks? | Deng | arXiv, 2025 | [arXiv](https://arxiv.org/abs/2509.16941v2) |
-| 195 | `zheng2026swebenchproverified` | SWE-Bench Pro Verified: A Reliable Benchmark for Software Engineering Agents | Zheng | arXiv, 2026 | [arXiv](https://arxiv.org/abs/2609.08149v3) |
-| 196 | `alhumam2026agentic` | Agentic AI for Early Bug Detection and Software Quality Assurance: A Multi-Agent Collaborative Framework | Alhumam | Journal article, 2026 | [DOI](https://doi.org/10.1007/s44196-026-01540-4) |
-| 197 | `alzahrani2026coverage` | Do Pre-Trained Code Models Add Value Beyond Software Metrics in Class-Level Defect Prediction? An Empirical Study of Input Coverage, Long-Code Aggregation, and Cross-Version Generalization | Alzahrani | Journal article, 2026 | [DOI](https://doi.org/10.3390/electronics15163544) |
-| 198 | `kgcommit2026` | KG-Commit: A Dynamic Knowledge Graph for Online Just-in-Time Software Defect Prediction | Hesamolhokama | arXiv, 2026 | [arXiv](https://arxiv.org/abs/2609.06272) |
-| 199 | `testexplora2026` | TestExplora: Benchmarking LLMs for Proactive Bug Discovery via Repository-Level Test Generation | Liu | Online, 2026 | [Paper](https://proceedings.mlr.press/v306/liu26ct.html) |
-| 200 | `liu2025human` | Human-in-the-loop online just-in-time software defect prediction: What have we achieved and what do we still miss? | Liu | Journal article, 2025 | [DOI](https://doi.org/10.1016/j.scico.2025.103296) |
-| 201 | `wang2026coding` | From Code Completion to Agentic Development: A Survey of AI Coding Agents, Ecosystems, and Evolving Software Engineering Practice | Wang | Journal article, 2026 | [DOI](https://doi.org/10.1007/s41019-026-00371-9) |
-| 202 | `yang2026review` | Can Agentic Code Review Catch Vulnerabilities Before They Are Merged? | Yang | arXiv, 2026 | [arXiv](https://arxiv.org/abs/2610.33509v2) |
-| 203 | `yin2026framework` | Evaluating agent frameworks for code-centric software engineering: A comprehensive empirical study | Yin | Journal article, 2026 | [DOI](https://doi.org/10.1016/j.jss.2026.113203) |
-| 204 | `ouaarous2026sqa` | Software quality assurance in the era of Agentic AI: a systematic mapping study | Ouaarous | Frontiers in Computer Science, 2026 | [DOI](https://doi.org/10.3389/fcomp.2026.1936730) |
-| 205 | `zhou2026progress` | Has cross-project defect prediction truly progressed? A five-year field diagnosis challenging the state-of-the-art | Zhou | Science of Computer Programming, 2026 | [DOI](https://doi.org/10.1016/j.scico.2026.103449) |
-| 206 | `liang2026fusion` | Revisiting pre-trained models and feature fusion strategies for just-in-time defect prediction | Liang | Information and Software Technology, 2026 | [DOI](https://doi.org/10.1016/j.infsof.2026.108170) |
-| 207 | `bludau2026bias` | Quantifying SZZ-induced evaluation bias in just-in-time defect prediction | Bludau | Software Quality Journal, 2026 | [DOI](https://doi.org/10.1007/s11219-026-09796-x) |
+> **Link conventions.** `DOI` links resolve through [doi.org](https://doi.org); `arXiv` links point to the abstract page on [arxiv.org](https://arxiv.org); `Paper` links point to the publisher, proceedings, or project record. Titles correspond one-to-one to the entries in the survey's bibliography.
 
 ---
 
-## Statistics
+## 1. Metric Prediction and Optimisation
+
+***Link to the survey: Sections 3, 7, and 13.*** This group covers conventional metric-based prediction, feature selection, ensembles, optimisation, AutoML, cross-project prediction, and cost-sensitive learning. These methods provide economical baselines and explicit decision variables for agentic comparisons.
+
+- Toward a Smell-aware Bug Prediction Model [[Paper]](https://doi.org/10.1109/TSE.2017.2770122) ![](https://img.shields.io/badge/IEEE_Transactions_on_Software_Engineering-2019-blue)
+- Enhancing software defect prediction: a framework with improved feature selection and ensemble machine learning [[Paper]](https://doi.org/10.7717/peerj-cs.1860) ![](https://img.shields.io/badge/PeerJ_Computer_Science-2024-blue)
+- HSoMLSDP: A Hybrid Swarm-Optimized Machine Learning Framework for Software Defect Prediction [[Paper]](https://doi.org/10.1109/ACCESS.2025.3557532) ![](https://img.shields.io/badge/IEEE_Access-2025-blue)
+- An Experimental Analysis on Automated Machine Learning for Software Defect Prediction [[Paper]](https://doi.org/10.1109/CEC60901.2024.10611946) ![](https://img.shields.io/badge/2024_IEEE_Congress_on_Evolutionary_Computation_(CEC)-2024-blue)
+- AutoML-Based Hyperparameter Optimization for Machine Learning Models in Software Defect Prediction [[Paper]](https://doi.org/10.1109/ICAISD68166.2025.11385606) ![](https://img.shields.io/badge/2025_IEEE_International_Conference_on_Advanced_Information_Scientific_Development_(ICAISD)-2025-blue)
+- A Novel Approach to Improve Software Defect Prediction Accuracy Using Machine Learning [[Paper]](https://doi.org/10.1109/ACCESS.2023.3287326) ![](https://img.shields.io/badge/IEEE_Access-2023-blue)
+- Enhancing Software Defect Prediction Through Advanced Machine Learning: Investigating Solutions to Key Limitations of Traditional Techniques [[Paper]](https://doi.org/10.1109/ISCS61804.2024.10581071) ![](https://img.shields.io/badge/2024_International_Conference_on_Intelligent_Systems_for_Cybersecurity_(ISCS)-2024-blue)
+- Software Defect Prediction Using Traditional Machine Learning and Ensemble Learning Algorithms [[Paper]](https://doi.org/10.47852/bonviewSWT52025645) ![](https://img.shields.io/badge/Smart_Wearable_Technology-2025-blue)
+- Software Defect Prediction Using an Intelligent Ensemble-Based Model [[Paper]](https://doi.org/10.1109/ACCESS.2024.3358201) ![](https://img.shields.io/badge/IEEE_Access-2024-blue)
+- Deep learning or classical machine learning? An empirical study on line-level software defect prediction [[Paper]](https://doi.org/10.1002/smr.2696) ![](https://img.shields.io/badge/Journal_of_Software:_Evolution_and_Process-2024-blue)
+- Software Defect Prediction Based on Machine Learning and Deep Learning Techniques: An Empirical Approach [[Paper]](https://doi.org/10.3390/ai5040086) ![](https://img.shields.io/badge/AI-2024-blue)
+- Software Defect Prediction Approach Based on a Diversity Ensemble Combined With Neural Network [[Paper]](https://doi.org/10.1109/TR.2024.3356515) ![](https://img.shields.io/badge/IEEE_Transactions_on_Reliability-2024-blue)
+- Performance Analysis of Feature Selection Methods in Software Defect Prediction: A Search Method Approach [[Paper]](https://doi.org/10.3390/APP9132764) ![](https://img.shields.io/badge/Applied_Sciences-2019-blue)
+- An empirical analysis of feature selection techniques for Software Defect Prediction [[Paper]](https://doi.org/10.32629/jai.v7i3.1097) ![](https://img.shields.io/badge/Journal_of_Autonomous_Intelligence-2024-blue)
+- MICVIF: an automatic unsupervised feature selection method for software defect prediction [[Paper]](https://doi.org/10.1109/ISPA63168.2024.00198) ![](https://img.shields.io/badge/2024_IEEE_International_Symposium_on_Parallel_and_Distributed_Processing_with_Applications_(ISPA)-2024-blue)
+- Optimal Metrics Selection for Software Defect Prediction [[Paper]](https://doi.org/10.5958/2249-3220.2017.00011.8) ![](https://img.shields.io/badge/International_Journal_of_Data_Mining_And_Emerging_Technologies-2017-blue)
+- Metrics Based Feature Selection for Software Defect Prediction [[Paper]](https://doi.org/10.23960/KOMPUTASI.V8I2.2670) ![](https://img.shields.io/badge/jurnal_komputasi-2020-blue)
+- Comparisons of Filter, Wrapper and Embedded-Based Feature Selection Techniques for Consistency of Software Metrics Analysis [[Paper]](https://doi.org/10.56471/slujst.v4i.238) ![](https://img.shields.io/badge/SLU_Journal_of_Science_and_Technology-2022-blue)
+- Which process metrics can significantly improve defect prediction models? An empirical study [[Paper]](https://doi.org/10.1007/s11219-014-9241-7) ![](https://img.shields.io/badge/Software_Quality_Journal-2015-blue)
+- A Robust Voting-Based Ensemble Model for Early Software Defect Prediction and Quality Assurance [[Paper]](https://doi.org/10.52783/cana.v32.7193) ![](https://img.shields.io/badge/Communications_on_Applied_Nonlinear_Analysis-2025-blue)
+- MBL-CPDP: A Multi-Objective Bilevel Method for Cross-Project Defect Prediction [[Paper]](https://doi.org/10.1109/TSE.2025.3577808) ![](https://img.shields.io/badge/IEEE_Transactions_on_Software_Engineering-2025-blue)
+- Grey Wolf Optimization Enhanced Random Forest Framework for LLM Software Defect Prediction [[Paper]](https://doi.org/10.1109/ICCTAC68277.2026.11524570) ![](https://img.shields.io/badge/2026_International_Conference_on_Current_Trends_in_Advanced_Computing_(ICCTAC)-2026-blue)
+- Quantum Vs. Classical Machine Learning Algorithms for Software Defect Prediction: Challenges and Opportunities [[Paper]](https://doi.org/10.1109/Q-SE66736.2025.00012) ![](https://img.shields.io/badge/2025_IEEE%2FACM_International_Workshop_on_Quantum_Software_Engineering_(Q--SE)-2025-blue)
+- Software Defect Prediction With Quantum-Inspired Feature Selection [[Paper]](https://doi.org/10.1155/acis/8864479) ![](https://img.shields.io/badge/Applied_Computational_Intelligence_and_Soft_Computing-2026-blue)
+- Boosting the Margin: A New Explanation for the Effectiveness of Voting Methods [[Paper]](https://doi.org/10.1214/aos/1024691352) ![](https://img.shields.io/badge/The_Annals_of_Statistics-1998-blue)
+- Q-Learning-Based Feature Selection for Software Defect Prediction [[Paper]](https://doi.org/10.58564/ijser.4.3.2025.320) ![](https://img.shields.io/badge/Al--Iraqia_Journal_for_Scientific_Engineering_Research-2025-blue)
+- Feature Selection and Dimensionality Reduction for Software Defect Prediction Using Hybrid Ensemble Learning [[Paper]](https://doi.org/10.1109/WcCST67302.2026.11496268) ![](https://img.shields.io/badge/2026_World_Conference_on_Computational_Science_and_Technology_(WcCST)-2026-blue)
+- Cost-Sensitive Hypergraph Learning With Structure Quality Preservation for IoT Software Defect Prediction [[Paper]](https://doi.org/10.1109/OJCOMS.2024.3514774) ![](https://img.shields.io/badge/IEEE_Open_Journal_of_the_Communications_Society-2025-blue)
+- Leveraging Machine Learning for Enhanced Software Defect Prediction and Quality Assurance: A Comparative Analysis [[Paper]](https://doi.org/10.1109/ICCIRT59484.2024.10921974) ![](https://img.shields.io/badge/2024_International_Conference_on_Computing_and_Intelligent_Reality_Technologies_(ICCIRT)-2024-blue)
+- A Framework for Developing Correct Software Programs through Software Defect Prediction and Elimination using Machine Learning Models [[Paper]](https://doi.org/10.22214/ijraset.2024.64162) ![](https://img.shields.io/badge/International_Journal_for_Research_in_Applied_Science_and_Engineering_Technology-2024-blue)
+- Optimum Accuracy of Software Defect Prediction using Machine Learning Technique [[Paper]](https://doi.org/10.1109/ESIC64052.2025.10962634) ![](https://img.shields.io/badge/2025_International_Conference_on_Emerging_Systems_and_Intelligent_Computing_(ESIC)-2025-blue)
+- Comparative Study of Machine Learning Based Defect Prediction Models for Python Software [[Paper]](https://doi.org/10.1109/ICIRCA65293.2025.11089647) ![](https://img.shields.io/badge/2025_6th_International_Conference_on_Inventive_Research_in_Computing_Applications_(ICIRCA)-2025-blue)
+- Real-Time Cross-Project Software Fault Prediction using Transfer Learning, Online Learning and Auto ML [[Paper]](https://doi.org/10.1109/medcom67532.2025.11405416) ![](https://img.shields.io/badge/2025_Modern_Electronics_Devices_and_Intelligent_Communication_Systems_(MEDCOM)-2025-blue)
+- A Software Defect Prediction Approach based on Machine Learning [[Paper]](https://doi.org/10.1109/IAEAC59436.2024.10503608) ![](https://img.shields.io/badge/2024_IEEE_7th_Advanced_Information_Technology,_Electronic_and_Automation_Control_Conference_(IAEAC)-2024-blue)
+- A large-scale empirical study of just-in-time quality assurance [[Paper]](https://doi.org/10.1109/TSE.2012.70) ![](https://img.shields.io/badge/IEEE_Transactions_on_Software_Engineering-2013-blue)
+- KG-Commit: A Dynamic Knowledge Graph for Online Just-in-Time Software Defect Prediction [[Paper]](https://arxiv.org/abs/2609.06272) ![](https://img.shields.io/badge/arXiv-2026-red)
+- Has cross-project defect prediction truly progressed? A five-year field diagnosis challenging the state-of-the-art [[Paper]](https://doi.org/10.1016/j.scico.2026.103449) ![](https://img.shields.io/badge/Science_of_Computer_Programming-2026-blue)
+- Investigation and Research on Several Key Issues of Software Defect Prediction [[Paper]](https://doi.org/10.1049/sfw2/6615496) ![](https://img.shields.io/badge/IET_Software-2025-blue)
+- Ensemble Learning for Software Defect Prediction: Performance, Practicality and Future Directions [[Paper]](https://doi.org/10.51519/journalisi.v7i3.1171) ![](https://img.shields.io/badge/Journal_of_Information_Systems_and_Informatics-2025-blue)
+
+---
+
+## 2. Datasets, Noise and Labels
+
+***Link to the survey: Sections 3 and 13.*** This group collects studies of datasets (NASA, PROMISE, JIT), noise and label quality, class imbalance, resampling, and validation. Dataset construction and label provenance determine whether reported gains are meaningful.
+
+- Class Imbalance Issue in Software Defect Prediction Models by various Machine Learning Techniques: An Empirical Study [[Paper]](https://doi.org/10.1109/ICSCC51209.2021.9528170) ![](https://img.shields.io/badge/2021_8th_International_Conference_on_Smart_Computing_and_Communications_(ICSCC)-2021-blue)
+- An empirical study toward dealing with noise and class imbalance issues in software defect prediction [[Paper]](https://doi.org/10.1007/s00500-021-06096-3) ![](https://img.shields.io/badge/Soft_Computing-2021-blue)
+- Current Trends in Class Imbalance Learning for Software Defect Prediction [[Paper]](https://doi.org/10.1109/ACCESS.2025.3532250) ![](https://img.shields.io/badge/IEEE_Access-2025-blue)
+- An Ensemble Oversampling Model for Class Imbalance Problem in Software Defect Prediction [[Paper]](https://doi.org/10.1109/ACCESS.2018.2817572) ![](https://img.shields.io/badge/IEEE_Access-2018-blue)
+- Tackling Class Imbalance Problem in Software Defect Prediction Through Cluster-Based Over-Sampling With Filtering [[Paper]](https://doi.org/10.1109/ACCESS.2019.2945858) ![](https://img.shields.io/badge/IEEE_Access-2019-blue)
+- Support Vector based Oversampling Technique for Handling Class Imbalance in Software Defect Prediction [[Paper]](https://doi.org/10.1109/confluence51648.2021.9377068) ![](https://img.shields.io/badge/2021_11th_International_Conference_on_Cloud_Computing,_Data_Science_&_Engineering_(Confluence)-2021-blue)
+- Genetic algorithm-based oversampling approach to prune the class imbalance issue in software defect prediction [[Paper]](https://doi.org/10.1007/s00500-021-06112-6) ![](https://img.shields.io/badge/Soft_Computing-2022-blue)
+- An adaptive synthetic sampling and batch generation-oriented hybrid approach for addressing class imbalance problem in software defect prediction [[Paper]](https://doi.org/10.1007/s00500-024-10378-x) ![](https://img.shields.io/badge/Soft_Computing-2024-blue)
+- ABL-SMOTE: A Novel Resampling Method by Handling Noisy and Borderline Challenge for Imbalanced Dataset for Software Defect Prediction [[Paper]](https://doi.org/10.1109/ACCESS.2025.3564183) ![](https://img.shields.io/badge/IEEE_Access-2025-blue)
+- Integration of Feature Selection with Data Level Approach for Software Defect Prediction [[Paper]](https://doi.org/10.33395/sinkron.v4i1.10137) ![](https://img.shields.io/badge/SinkrOn-2019-blue)
+- A Novel Feature Selection Method Based on Maximum Likelihood Logistic Regression for Imbalanced Learning in Software Defect Prediction [[Paper]](https://doi.org/10.34028/iajit/17/5/5) ![](https://img.shields.io/badge/The_International_Arab_Journal_of_Information_Technology-2020-blue)
+- A three-step combination strategy for addressing outliers and class imbalance in software defect prediction [[Paper]](https://doi.org/10.11591/ijai.v13.i3.pp2987-2998) ![](https://img.shields.io/badge/IAES_International_Journal_of_Artificial_Intelligence_(IJ--AI)-2024-blue)
+- Hybrid Feature Selection and Balancing Data Approach for Improved Software Defect Prediction [[Paper]](https://doi.org/10.35882/ijeeemi.v7i2.67) ![](https://img.shields.io/badge/Indonesian_Journal_of_Electronics,_Electromedical_Engineering,_and_Medical_Informatics-2025-blue)
+- Integrating Adaptive Sampling with Ensembles Model for Software Defect Prediction [[Paper]](https://doi.org/10.22219/kinetik.v10i2.2191) ![](https://img.shields.io/badge/Kinetik:_Game_Technology,_Information_System,_Computer_Network,_Computing,_Electronics,_and_Control-2025-blue)
+- SCAR-CMB: A Class-Reweighted and Interaction-Aware Feature Selection Method for Imbalanced Software Defect Prediction [[Paper]](https://doi.org/10.3390/info17070658) ![](https://img.shields.io/badge/Information-2026-blue)
+- A Survey on Handling Imbalance Data on Software Defect Prediction [[Paper]](https://doi.org/10.1109/ICITISEE63424.2024.10730271) ![](https://img.shields.io/badge/2024_8th_International_Conference_on_Information_Technology,_Information_Systems_and_Electrical_Engineering_(ICITISEE)-2024-blue)
+- A Review Of Cluster Under-Sampling In Unbalanced Dataset As A Methods For Improving Software Defect Prediction [[Paper]](https://doi.org/10.59568/JASIC-2023-4-2-03) ![](https://img.shields.io/badge/Journal_of_Applied_Sciences,_Information_and_Computing-2023-blue)
+- Evaluating SMOTE-based Class Imbalance Handling in Software Defect Prediction [[Paper]](https://doi.org/10.9734/jamcs/2026/v41i62161) ![](https://img.shields.io/badge/Journal_of_Advances_in_Mathematics_and_Computer_Science-2026-blue)
+- Performance Analysis of Resampling Techniques on Class Imbalance Issue in Software Defect Prediction [[Paper]](https://doi.org/10.5815/ijitcs.2019.11.05) ![](https://img.shields.io/badge/International_Journal_of_Information_Technology_and_Computer_Science-2019-blue)
+- A Survey on Feature Selection in Imbalanced Data for Software Defect Prediction [[Paper]](https://doi.org/10.1109/ICIC60109.2023.10382016) ![](https://img.shields.io/badge/2023_Eighth_International_Conference_on_Informatics_and_Computing_(ICIC)-2023-blue)
+- Improving Software Defect Prediction Performance through Effective Forward Selection Method with Linear Regression for Handling Class Imbalance [[Paper]](https://doi.org/10.1109/ICITRI62858.2024.10699214) ![](https://img.shields.io/badge/2024_International_Conference_on_Information_Technology_Research_and_Innovation_(ICITRI)-2024-blue)
+- Improving Software Defect Prediction in Noisy Imbalanced Datasets [[Paper]](https://doi.org/10.3390/app131810466) ![](https://img.shields.io/badge/Applied_Sciences-2023-blue)
+- Performance Analysis of Machine Learning Techniques on Software Defect Prediction using NASA Datasets [[Paper]](https://doi.org/10.14569/ijacsa.2019.0100538) ![](https://img.shields.io/badge/International_Journal_of_Advanced_Computer_Science_and_Applications-2019-blue)
+- An empirical comparison of data transformation techniques for clustering-based unsupervised software defect prediction [[Paper]](https://doi.org/10.1109/APSEC66846.2025.00050) ![](https://img.shields.io/badge/2025_32nd_Asia--Pacific_Software_Engineering_Conference_(APSEC)-2025-blue)
+- Data Quality: Some Comments on the NASA Software Defect Datasets [[Paper]](https://doi.org/10.1109/TSE.2013.11) ![](https://img.shields.io/badge/IEEE_Transactions_on_Software_Engineering-2013-blue)
+- Are Fix-Inducing Changes a Moving Target? A Longitudinal Case Study of Just-In-Time Defect Prediction [[Paper]](https://doi.org/10.1109/TSE.2017.2693980) ![](https://img.shields.io/badge/IEEE_Transactions_on_Software_Engineering-2018-blue)
+- Quantifying SZZ-induced evaluation bias in just-in-time defect prediction [[Paper]](https://doi.org/10.1007/s11219-026-09796-x) ![](https://img.shields.io/badge/Software_Quality_Journal-2026-blue)
+- A systematic literature review on software defect prediction using artificial intelligence: Datasets, Data Validation Methods, Approaches, and Tools [[Paper]](https://doi.org/10.1016/j.engappai.2022.104773) ![](https://img.shields.io/badge/Engineering_Applications_of_Artificial_Intelligence-2022-blue)
+- Comprehensive Bibliographic Survey and Forward-Looking Recommendations for Software Defect Prediction: Datasets, Validation Methodologies, Prediction Approaches, and Tools [[Paper]](https://doi.org/10.1109/ACCESS.2024.3517419) ![](https://img.shields.io/badge/IEEE_Access-2025-blue)
+- SOFTWARE DEFECT PREDICTION MODELS FOR MITIGATING THE RISK OF BUG RECURRENCE IN LINES OF CODES: A SYSTEMATIC REVIEW [[Paper]](https://doi.org/10.33003/fjs-2025-0903-3085) ![](https://img.shields.io/badge/FUDMA_JOURNAL_OF_SCIENCES-2025-blue)
+- Human-in-the-loop online just-in-time software defect prediction: What have we achieved and what do we still miss? [[Paper]](https://doi.org/10.1016/j.scico.2025.103296) ![](https://img.shields.io/badge/Journal-2025-blue)
+
+---
+
+## 3. Neural, Syntax and Graphs
+
+***Link to the survey: Sections 3, 5-7.*** This group covers deep learning, AST and graph representations, BERT and Transformer encoders, and hybrid neural models for defect prediction. It distinguishes representation choices from runtime orchestration.
+
+- Software defect prediction using a bidirectional LSTM network combined with oversampling techniques [[Paper]](https://doi.org/10.1007/s10586-023-04170-z) ![](https://img.shields.io/badge/Cluster_Computing-2024-blue)
+- GCN2defect : Graph Convolutional Networks for SMOTETomek-based Software Defect Prediction [[Paper]](https://doi.org/10.1109/ISSRE52982.2021.00020) ![](https://img.shields.io/badge/2021_IEEE_32nd_International_Symposium_on_Software_Reliability_Engineering_(ISSRE)-2021-blue)
+- Software Defect Prediction Model based on AST and Deep Learning [[Paper]](https://doi.org/10.12694/scpe.v26i5.4910) ![](https://img.shields.io/badge/Scalable_Computing:_Practice_and_Experience-2025-blue)
+- EDP-BGCNN: Effective Defect Prediction via BERT-based Graph Convolutional Neural Network [[Paper]](https://doi.org/10.1109/COMPSAC57700.2023.00114) ![](https://img.shields.io/badge/2023_IEEE_47th_Annual_Computers,_Software,_and_Applications_Conference_(COMPSAC)-2023-blue)
+- Software Defect Prediction Model Based on Syntactic Semantics and Flow Information Features [[Paper]](https://doi.org/10.1109/DSA63982.2024.00013) ![](https://img.shields.io/badge/2024_11th_International_Conference_on_Dependable_Systems_and_Their_Applications_(DSA)-2024-blue)
+- Detecting Condition-Related Bugs with Control Flow Graph Neural Network [[Paper]](https://doi.org/10.1145/3597926.3598142) ![](https://img.shields.io/badge/Proceedings_of_the_32nd_ACM_SIGSOFT_International_Symposium_on_Software_Testing_and_Analysis-2023-blue)
+- Cross-Project Defect Prediction Using Transfer Learning with Long Short-Term Memory Networks [[Paper]](https://doi.org/10.1049/2024/5550801) ![](https://img.shields.io/badge/IET_Software-2024-blue)
+- Improving Software Defect Detection With LSTM-Based Semantic Modeling and Class Imbalance Handling [[Paper]](https://doi.org/10.1109/OJCS.2025.3613134) ![](https://img.shields.io/badge/IEEE_Open_Journal_of_the_Computer_Society-2025-blue)
+- Enhancing the Software Defect Prediction using AutoInt [[Paper]](https://doi.org/10.1109/BigComp64353.2025.00029) ![](https://img.shields.io/badge/2025_IEEE_International_Conference_on_Big_Data_and_Smart_Computing_(BigComp)-2025-blue)
+- Transformer-Based Framework for Enhancing Software Defect Prediction: Integration with LSTM and Hybrid Learning [[Paper]](https://doi.org/10.52783/jisem.v10i38s.6837) ![](https://img.shields.io/badge/Journal_of_Information_Systems_Engineering_and_Management-2025-blue)
+- GCB-AST: A Software Defect Prediction Method Based on GraphCodeBert Feature Extraction [[Paper]](https://doi.org/10.1109/AINIT65432.2025.11035199) ![](https://img.shields.io/badge/2025_IEEE_6th_International_Seminar_on_Artificial_Intelligence,_Networking_and_Information_Technology_(AINIT)-2025-blue)
+- Towards Reliable Software: Effective Defect Prediction Using Graph-Based and Neural Network Approaches [[Paper]](https://doi.org/10.1109/IACIS65746.2025.11211174) ![](https://img.shields.io/badge/2025_2nd_International_Conference_on_Intelligent_Algorithms_for_Computational_Intelligence_Systems_(IACIS)-2025-blue)
+- Hybrid deep learning approach for software defect prediction: Diffusion kernel attention and gudermannian networks [[Paper]](https://doi.org/10.1177/02666669251342553) ![](https://img.shields.io/badge/Information_Development-2025-blue)
+- Software Defect Prediction using Dimensionality Reduction and Deep Learning [[Paper]](https://doi.org/10.1109/ICICV50876.2021.9388622) ![](https://img.shields.io/badge/2021_Third_International_Conference_on_Intelligent_Communication_Technologies_and_Virtual_Mobile_Networks_(ICICV)-2021-blue)
+- Software Defect Prediction Using Adaptive Differential Evolution-based Quantum Variational Autoencoder-Transformer (ADE-QVAET) Model [[Paper]](https://doi.org/10.1109/ICoDSE68111.2025.11351761) ![](https://img.shields.io/badge/2025_IEEE_International_Conference_on_Data_and_Software_Engineering_(ICoDSE)-2025-blue)
+- Bug Severity Prediction: A Comprehensive Review and Preliminary Results Using Pre-Trained Transformers [[Paper]](https://doi.org/10.1109/ICCCES62661.2026.11436686) ![](https://img.shields.io/badge/2026_5th_International_Conference_on_Communication,_Computing_and_Electronics_Systems_(ICCCES)-2026-blue)
+- An Introductory Review of Deep Learning for Prediction Models With Big Data [[Paper]](https://doi.org/10.3389/frai.2020.00004) ![](https://img.shields.io/badge/Frontiers_in_Artificial_Intelligence-2020-blue)
+- Dynamic Decay Adjustment in Radial Basis Function Networks: Does It Improve Software Defect Prediction? [[Paper]](https://doi.org/10.24042/ijecs.v5i2.29288) ![](https://img.shields.io/badge/International_Journal_of_Electronics_and_Communications_Systems-2025-blue)
+- BugPre: an intelligent software version-to-version bug prediction system using graph convolutional neural networks [[Paper]](https://doi.org/10.1007/s40747-022-00848-w) ![](https://img.shields.io/badge/Complex_&_Intelligent_Systems-2023-blue)
+- An Empirical Investigation on the Use of Large Language Models for Performance Bug Detection [[Paper]](https://doi.org/10.1109/SANER67736.2026.00044) ![](https://img.shields.io/badge/2026_IEEE_International_Conference_on_Software_Analysis,_Evolution_and_Reengineering_(SANER)-2026-blue)
+- Advanced Deep Learning Models for Cloud-Based Bug Tracking and Software Defect Prediction: Integrating Transformer [[Paper]](https://doi.org/10.14741/ijmcr/v.12.6.4) ![](https://img.shields.io/badge/International_Journal_of_Multidisciplinary_and_Current_Research-2025-blue)
+- Automated Models for Predicting Software Defects in Hybrid Message Passing Interface (MPI) and Open Multi-Processing (OpenMP) Parallel Programs Using Deep Learning [[Paper]](https://doi.org/10.1109/ACCESS.2025.3559807) ![](https://img.shields.io/badge/IEEE_Access-2025-blue)
+- Method-Level Bug Severity Prediction using Source Code Metrics and LLMs [[Paper]](https://doi.org/10.1109/ISSRE59848.2023.00055) ![](https://img.shields.io/badge/2023_IEEE_34th_International_Symposium_on_Software_Reliability_Engineering_(ISSRE)-2023-blue)
+- Utilizing source code syntax patterns to detect bug inducing commits using machine learning models [[Paper]](https://doi.org/10.1007/s11219-022-09611-3) ![](https://img.shields.io/badge/Software_Quality_Journal-2023-blue)
+
+---
+
+## 4. Code-Model Foundations
+
+***Link to the survey: Sections 3 and 5.*** This group covers pre-trained code models (CodeBERT, GraphCodeBERT, CodeT5), structural analyses of code language models, and their application to defect-related tasks.
+
+- Software Defect Prediction via Code Language Models [[Paper]](https://doi.org/10.1109/ICCTIT60726.2023.10435711) ![](https://img.shields.io/badge/2023_3rd_International_Conference_on_Communication_Technology_and_Information_Technology_(ICCTIT)-2023-blue)
+- CodeBERT: A Pre-Trained Model for Programming and Natural Languages [[Paper]](https://arxiv.org/abs/2002.08155v4) ![](https://img.shields.io/badge/arXiv-2020-red)
+- GraphCodeBERT: Pre-training Code Representations with Data Flow [[Paper]](https://arxiv.org/abs/2009.08366v4) ![](https://img.shields.io/badge/arXiv-2021-red)
+- CodeT5: Identifier-aware Unified Pre-trained Encoder-Decoder Models for Code Understanding and Generation [[Paper]](https://arxiv.org/abs/2109.00859v1) ![](https://img.shields.io/badge/arXiv-2021-red)
+- Attention Is All You Need [[Paper]](https://arxiv.org/abs/1706.03762v7) ![](https://img.shields.io/badge/arXiv-2017-red)
+- The EarlyBIRD Catches the Bug: On Exploiting Early Layers of Encoder Models for More Efficient Code Classification [[Paper]](https://doi.org/10.1145/3611643.3616304) ![](https://img.shields.io/badge/Proceedings_of_the_31st_ACM_Joint_European_Software_Engineering_Conference_and_Symposium_on_the_Foundations_of_Software_Engineering-2023-blue)
+- What do they capture?: a structural analysis of pre-trained language models for source code [[Paper]](https://doi.org/10.1145/3510003.3510050) ![](https://img.shields.io/badge/Proceedings_of_the_44th_International_Conference_on_Software_Engineering-2022-blue)
+- Pre-training by Predicting Program Dependencies for Vulnerability Analysis Tasks [[Paper]](https://doi.org/10.1145/3597503.3639142) ![](https://img.shields.io/badge/Proceedings_of_the_IEEE%2FACM_46th_International_Conference_on_Software_Engineering-2024-blue)
+- Improving Bug Detection via Context-Based Code Representation Learning and Attention-Based Neural Networks [[Paper]](https://doi.org/10.1145/3360588) ![](https://img.shields.io/badge/Proceedings_of_the_ACM_on_Programming_Languages-2019-blue)
+- Improving Cross-Language Code Clone Detection via Code Representation Learning and Graph Neural Networks [[Paper]](https://doi.org/10.1109/TSE.2023.3311796) ![](https://img.shields.io/badge/IEEE_Transactions_on_Software_Engineering-2023-blue)
+- ReDef: Do Code Language Models Truly Understand Code Changes for Just-in-Time Software Defect Prediction? [[Paper]](https://doi.org/10.1145/3808179) ![](https://img.shields.io/badge/Proceedings_of_the_ACM_on_Software_Engineering-2026-blue)
+- Do Pre-Trained Code Models Add Value Beyond Software Metrics in Class-Level Defect Prediction? An Empirical Study of Input Coverage, Long-Code Aggregation, and Cross-Version Generalization [[Paper]](https://doi.org/10.3390/electronics15163544) ![](https://img.shields.io/badge/Journal-2026-blue)
+- Revisiting pre-trained models and feature fusion strategies for just-in-time defect prediction [[Paper]](https://doi.org/10.1016/j.infsof.2026.108170) ![](https://img.shields.io/badge/Information_and_Software_Technology-2026-blue)
+
+---
+
+## 5. Post-Training and Prompting
+
+***Link to the survey: Sections 5 and 8.*** This group covers instruction tuning, preference optimisation, parameter-efficient adaptation, prompt tuning, and domain-tailored adaptation. Adaptation effects must be separated from stronger base models and added context.
+
+- Training language models to follow instructions with human feedback [[Paper]](https://arxiv.org/abs/2203.02155v1) ![](https://img.shields.io/badge/arXiv-2022-red)
+- Direct Preference Optimization: Your Language Model is Secretly a Reward Model [[Paper]](https://arxiv.org/abs/2305.18290v3) ![](https://img.shields.io/badge/arXiv-2023-red)
+- LLM Post-Training: A Deep Dive into Reasoning Large Language Models [[Paper]](https://arxiv.org/abs/2502.21321v2) ![](https://img.shields.io/badge/arXiv-2025-red)
+- LoRA: Low-Rank Adaptation of Large Language Models [[Paper]](https://arxiv.org/abs/2106.09685v2) ![](https://img.shields.io/badge/arXiv-2022-red)
+- Prompt Tuning in Code Intelligence: An Experimental Evaluation [[Paper]](https://doi.org/10.1109/TSE.2023.3313881) ![](https://img.shields.io/badge/IEEE_Transactions_on_Software_Engineering-2023-blue)
+- Research on High-Quality Prompt Engineering for Large Language Models in Software Defect Prediction [[Paper]](https://doi.org/10.1109/IJCNN64981.2025.11227566) ![](https://img.shields.io/badge/2025_International_Joint_Conference_on_Neural_Networks_(IJCNN)-2025-blue)
+- Project Evolution-aware Prompting of LLMs for Just-in-time Defect Prediction in Edge-cloud Systems [[Paper]](https://doi.org/10.13052/jwe1540-9589.2535) ![](https://img.shields.io/badge/Journal_of_Web_Engineering-2026-blue)
+- Domain Tailored Large Language Models for Log Mask Prediction in Cellular Network Diagnostics [[Paper]](https://doi.org/10.1109/TNSM.2025.3541384) ![](https://img.shields.io/badge/IEEE_Transactions_on_Network_and_Service_Management-2025-blue)
+- LLMs for Defect Prediction in Evolving Datasets: Emerging Results and Future Directions [[Paper]](https://doi.org/10.1145/3696630.3728491) ![](https://img.shields.io/badge/Proceedings_of_the_33rd_ACM_International_Conference_on_the_Foundations_of_Software_Engineering-2025-blue)
+
+---
+
+## 6. Reasoning, Planning and Memory
+
+***Link to the survey: Sections 4, 6, and 8.*** This group collects broad agentic surveys and the reasoning, planning, reinforcement-learning, and memory foundations that underpin agentic defect investigation.
+
+- Agentic Large Language Models, a Survey [[Paper]](https://doi.org/10.1613/jair.1.18675) ![](https://img.shields.io/badge/Journal_of_Artificial_Intelligence_Research-2025-blue)
+- A survey on large language model based autonomous agents [[Paper]](https://doi.org/10.1007/s11704-024-40231-1) ![](https://img.shields.io/badge/Frontiers_of_Computer_Science-2024-blue)
+- Agentic AI: Autonomous Intelligence for Complex Goals—A Comprehensive Survey [[Paper]](https://doi.org/10.1109/ACCESS.2025.3532853) ![](https://img.shields.io/badge/IEEE_Access-2025-blue)
+- The Rise of Agentic AI: A Review of Definitions, Frameworks, Architectures, Applications, Evaluation Metrics, and Challenges [[Paper]](https://doi.org/10.3390/fi17090404) ![](https://img.shields.io/badge/Future_Internet-2025-blue)
+- AGENTIC AI - THE RISE OF AUTONOMOUS INTELLIGENT AGENTS IN THE ERA OF LLMS [[Paper]](https://doi.org/10.21817/indjcse/2025/v16i1/251602024) ![](https://img.shields.io/badge/Indian_Journal_of_Computer_Science_and_Engineering-2025-blue)
+- Agentic AI: A Survey of Autonomous Agents, Architectures, and Emerging Applications [[Paper]](https://doi.org/10.1109/ICTBIG68706.2025.11323264) ![](https://img.shields.io/badge/2025_IEEE_5th_International_Conference_on_ICT_in_Business_Industry_&_Government_(ICTBIG)-2025-blue)
+- Artificial intelligence agents and agentic AI systems: Architectures, capabilities, applications, challenges, and future directions [[Paper]](https://doi.org/10.70593/10.70593/deepsci.0202030) ![](https://img.shields.io/badge/International_Journal_of_Applied_Resilience_and_Sustainability-2026-blue)
+- Chain-of-Thought Prompting Elicits Reasoning in Large Language Models [[Paper]](https://arxiv.org/abs/2201.11903v6) ![](https://img.shields.io/badge/arXiv-2022-red)
+- Self-Consistency Improves Chain of Thought Reasoning in Language Models [[Paper]](https://arxiv.org/abs/2203.11171v4) ![](https://img.shields.io/badge/arXiv-2023-red)
+- ReAct: Synergizing Reasoning and Acting in Language Models [[Paper]](https://arxiv.org/abs/2210.03629v3) ![](https://img.shields.io/badge/arXiv-2023-red)
+- A Comprehensive Survey of Multiagent Reinforcement Learning [[Paper]](https://doi.org/10.1109/TSMCC.2007.913919) ![](https://img.shields.io/badge/IEEE_Transactions_on_Systems,_Man,_and_Cybernetics,_Part_C_(Applications_and_Reviews)-2008-blue)
+- Reinforcement Learning in Mathematical Decision-Making: Bridging Theory and Applications [[Paper]](https://doi.org/10.1109/ICICAT68430.2025.11414662) ![](https://img.shields.io/badge/2025_3rd_International_Conference_on_IoT,_Communication_and_Automation_Technology_(ICICAT)-2025-blue)
+- Reinforcement Learning or Active Inference? [[Paper]](https://doi.org/10.1371/journal.pone.0006421) ![](https://img.shields.io/badge/PLoS_ONE-2009-blue)
+- Reflexion: Language Agents with Verbal Reinforcement Learning [[Paper]](https://arxiv.org/abs/2303.11366v4) ![](https://img.shields.io/badge/arXiv-2023-red)
+- Hamilton–Jacobi–Bellman Equations and Reinforcement Learning: A Theoretical Framework and Empirical Study for Dynamic Credit Decision-Making [[Paper]](https://doi.org/10.3390/math14112004) ![](https://img.shields.io/badge/Mathematics-2026-blue)
+- Tree of Thoughts: Deliberate Problem Solving with Large Language Models [[Paper]](https://arxiv.org/abs/2305.10601v2) ![](https://img.shields.io/badge/arXiv-2023-red)
+
+---
+
+## 7. Repository Tools and Repair
+
+***Link to the survey: Sections 9 and 12.*** This group covers repository agents, tool use, fault localisation, program repair, debugging, and agentic defect investigation. Tool permissions and independent verification remain distinct requirements.
+
+- SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering [[Paper]](https://arxiv.org/abs/2405.15793v3) ![](https://img.shields.io/badge/arXiv-2024-red)
+- OpenHands: An Open Platform for AI Software Developers as Generalist Agents [[Paper]](https://arxiv.org/abs/2407.16741v3) ![](https://img.shields.io/badge/arXiv-2025-red)
+- AgentFL: Scaling LLM-based Fault Localization to Project-Level Context [[Paper]](https://arxiv.org/abs/2403.16362v2) ![](https://img.shields.io/badge/arXiv-2024-red)
+- RGFL: Reasoning Guided Fault Localization for Automated Program Repair Using Large Language Models [[Paper]](https://arxiv.org/abs/2601.18044v1) ![](https://img.shields.io/badge/arXiv-2026-red)
+- FeedbackEval: A Benchmark for Evaluating Large Language Models in Feedback-Driven Code Repair Tasks [[Paper]](https://arxiv.org/abs/2504.06939v2) ![](https://img.shields.io/badge/arXiv-2025-red)
+- Development of an Autonomous Agent for Iterative Code Generation and Automated Debugging [[Paper]](https://doi.org/10.22214/ijraset.2026.79218) ![](https://img.shields.io/badge/International_Journal_for_Research_in_Applied_Science_and_Engineering_Technology-2026-blue)
+- Toolformer: Language Models Can Teach Themselves to Use Tools [[Paper]](https://arxiv.org/abs/2302.04761v1) ![](https://img.shields.io/badge/arXiv-2023-red)
+- Let the Code Speak: Incorporating Program Dynamic State for Better Method-Level Fault Localization [[Paper]](https://doi.org/10.1109/ASE63991.2025.00072) ![](https://img.shields.io/badge/2025_40th_IEEE%2FACM_International_Conference_on_Automated_Software_Engineering_(ASE)-2025-blue)
+- An Empirical Study on LLM-based Agents for Automated Bug Fixing [[Paper]](https://arxiv.org/abs/2411.10213v2) ![](https://img.shields.io/badge/arXiv-2024-red)
+- Review of Large Language Model-Based Software Fault Localization Techniques [[Paper]](https://doi.org/10.1109/DSA66321.2025.00021) ![](https://img.shields.io/badge/2025_12th_International_Conference_on_Dependable_Systems_and_Their_Applications_(DSA)-2025-blue)
+- Agentless: Demystifying LLM-based Software Engineering Agents [[Paper]](https://arxiv.org/abs/2407.01489v2) ![](https://img.shields.io/badge/arXiv-2024-red)
+- From Illusion to Insight: Change-Aware File-Level Software Defect Prediction Using Agentic AI [[Paper]](https://arxiv.org/abs/2512.23875v1) ![](https://img.shields.io/badge/arXiv-2025-red)
+
+---
+
+## 8. Multi-Agent Coordination
+
+***Link to the survey: Section 10.*** This group covers multi-agent coordination patterns, surveys, debate, failure modes, and collaborative repair. Claims of benefit should be compared with resource-matched single controllers.
+
+- LLM-Based Multi-Agent Systems for Software Engineering: Literature Review, Vision, and the Road Ahead [[Paper]](https://doi.org/10.1145/3712003) ![](https://img.shields.io/badge/ACM_Transactions_on_Software_Engineering_and_Methodology-2025-blue)
+- A survey on LLM-based multi-agent systems: workflow, infrastructure, and challenges [[Paper]](https://doi.org/10.1007/s44336-024-00009-2) ![](https://img.shields.io/badge/Vicinagearth-2024-blue)
+- AI Agentic Programming: A Survey of Techniques, Challenges, and Opportunities [[Paper]](https://arxiv.org/abs/2508.11126v2) ![](https://img.shields.io/badge/arXiv-2025-red)
+- Evaluating Multi-Agent AI Systems for Automated Bug Detection and Code Refactoring [[Paper]](https://doi.org/10.22214/ijraset.2025.74423) ![](https://img.shields.io/badge/International_Journal_for_Research_in_Applied_Science_and_Engineering_Technology-2025-blue)
+- Fully Autonomous Programming Using Iterative Multi-Agent Debugging with Large Language Models [[Paper]](https://doi.org/10.1145/3719351) ![](https://img.shields.io/badge/ACM_Transactions_on_Evolutionary_Learning_and_Optimization-2025-blue)
+- SWE-Debate: Competitive Multi-Agent Debate for Software Issue Resolution [[Paper]](https://arxiv.org/abs/2507.23348v1) ![](https://img.shields.io/badge/arXiv-2025-red)
+- Why Do Multi-Agent LLM Systems Fail? [[Paper]](https://arxiv.org/abs/2503.13657v3) ![](https://img.shields.io/badge/arXiv-2025-red)
+- SGAgent: Suggestion-Guided LLM-Based Multi-Agent Framework for Repository-Level Software Repair [[Paper]](https://arxiv.org/abs/2602.23647v2) ![](https://img.shields.io/badge/arXiv-2026-red)
+- Agentic AI for Early Bug Detection and Software Quality Assurance: A Multi-Agent Collaborative Framework [[Paper]](https://doi.org/10.1007/s44196-026-01540-4) ![](https://img.shields.io/badge/Journal-2026-blue)
+
+---
+
+## 9. Evaluation and Benchmarks
+
+***Link to the survey: Sections 2 and 13.*** This group covers review methodology, benchmarking, validation design, evaluation metrics, cost-benefit assessment, and agentic evaluation surveys. These works define what reported results do and do not establish.
+
+- Preferred Reporting Items for Systematic Reviews and Meta-Analyses: The PRISMA Statement [[Paper]](https://doi.org/10.1371/journal.pmed.1000097) ![](https://img.shields.io/badge/PLoS_Medicine-2009-blue)
+- The PRISMA 2020 statement: an updated guideline for reporting systematic reviews [[Paper]](https://doi.org/10.1136/bmj.n71) ![](https://img.shields.io/badge/BMJ-2021-blue)
+- Literature review as a research methodology: An overview and guidelines [[Paper]](https://doi.org/10.1016/j.jbusres.2019.07.039) ![](https://img.shields.io/badge/Journal_of_Business_Research-2019-blue)
+- A Systematic Review of Learning-Based Software Defect Prediction [[Paper]](https://doi.org/10.70003/160792642025072604009) ![](https://img.shields.io/badge/Journal_of_Internet_Technology-2025-blue)
+- From benchmarks to deployment: a comprehensive review of agentic AI evaluation [[Paper]](https://doi.org/10.1007/s10462-026-11571-0) ![](https://img.shields.io/badge/Artificial_Intelligence_Review-2026-blue)
+- Methods and Techniques of Agentic Software Engineering: A Systematic Literature Review [[Paper]](https://doi.org/10.1109/ACCESS.2026.3652325) ![](https://img.shields.io/badge/IEEE_Access-2026-blue)
+- Exploring the relationship between performance metrics and cost saving potential of defect prediction models [[Paper]](https://doi.org/10.1007/s10664-022-10224-4) ![](https://img.shields.io/badge/Empirical_Software_Engineering-2022-blue)
+- Costs and Benefits of Machine Learning Software Defect Prediction: Industrial Case Study [[Paper]](https://doi.org/10.1145/3663529.3663831) ![](https://img.shields.io/badge/Companion_Proceedings_of_the_32nd_ACM_International_Conference_on_the_Foundations_of_Software_Engineering-2024-blue)
+- SWE-bench: Can Language Models Resolve Real-World GitHub Issues? [[Paper]](https://arxiv.org/abs/2310.06770v3) ![](https://img.shields.io/badge/arXiv-2024-red)
+- SWE-smith: Scaling Data for Software Engineering Agents [[Paper]](https://arxiv.org/abs/2504.21798v2) ![](https://img.shields.io/badge/arXiv-2025-red)
+- SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks? [[Paper]](https://arxiv.org/abs/2509.16941v2) ![](https://img.shields.io/badge/arXiv-2025-red)
+- SWE-Bench Pro Verified: A Reliable Benchmark for Software Engineering Agents [[Paper]](https://arxiv.org/abs/2609.08149v3) ![](https://img.shields.io/badge/arXiv-2026-red)
+- TestExplora: Benchmarking LLMs for Proactive Bug Discovery via Repository-Level Test Generation [[Paper]](https://proceedings.mlr.press/v306/liu26ct.html) ![](https://img.shields.io/badge/PMLR-2026-blue)
+- Evaluating agent frameworks for code-centric software engineering: A comprehensive empirical study [[Paper]](https://doi.org/10.1016/j.jss.2026.113203) ![](https://img.shields.io/badge/Journal-2026-blue)
+- Software quality assurance in the era of Agentic AI: a systematic mapping study [[Paper]](https://doi.org/10.3389/fcomp.2026.1936730) ![](https://img.shields.io/badge/Frontiers_in_Computer_Science-2026-blue)
+- Effort-aware ROC Curves: a Comprehensive Approach to the Evaluation of Software Defect Prediction Models [[Paper]](https://doi.org/10.1145/3821214) ![](https://img.shields.io/badge/ACM_Transactions_on_Software_Engineering_and_Methodology-2026-blue)
+- Coding Agents: A Comprehensive Survey of Automated Bug Fixing Systems and Benchmarks [[Paper]](https://doi.org/10.1109/CSNT64827.2025.10968728) ![](https://img.shields.io/badge/2025_IEEE_14th_International_Conference_on_Communication_Systems_and_Network_Technologies_(CSNT)-2025-blue)
+- From Code Completion to Agentic Development: A Survey of AI Coding Agents, Ecosystems, and Evolving Software Engineering Practice [[Paper]](https://doi.org/10.1007/s41019-026-00371-9) ![](https://img.shields.io/badge/Journal-2026-blue)
+
+---
+
+## 10. Security and Privacy
+
+***Link to the survey: Section 11.*** This group covers vulnerability analysis, privacy-preserving prediction, prompt injection, runtime governance, and agentic code review. Security controls must be evaluated alongside benign-task completion.
+
+- Privacy-Preserving Methods for Bug Severity Prediction [[Paper]](https://doi.org/10.1145/3756681.3757011) ![](https://img.shields.io/badge/Proceedings_of_the_29th_International_Conference_on_Evaluation_and_Assessment_in_Software_Engineering-2025-blue)
+- Outside the Comfort Zone: Analysing LLM Capabilities in Software Vulnerability Detection [[Paper]](https://doi.org/10.1007/978-3-031-70879-4_14) ![](https://img.shields.io/badge/Lecture_Notes_in_Computer_Science-2024-blue)
+- Enhancing Software Vulnerability Analysis via Large Language Models: A Systematic Review [[Paper]](https://doi.org/10.1109/DSC67331.2025.00092) ![](https://img.shields.io/badge/2025_IEEE_10th_International_Conference_on_Data_Science_in_Cyberspace_(DSC)-2025-blue)
+- AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents [[Paper]](https://arxiv.org/abs/2406.13352v3) ![](https://img.shields.io/badge/arXiv-2024-red)
+- Can Agentic Code Review Catch Vulnerabilities Before They Are Merged? [[Paper]](https://arxiv.org/abs/2610.33509v2) ![](https://img.shields.io/badge/arXiv-2026-red)
+- MI9: An Integrated Runtime Governance Framework for Agentic AI [[Paper]](https://arxiv.org/abs/2508.03858v4) ![](https://img.shields.io/badge/arXiv-2025-red)
+- Architecting Agentic AI Systems: Product and System Design Patterns for Trustworthy Autonomous Decision-Making [[Paper]](https://doi.org/10.22399/ijcesen.5064) ![](https://img.shields.io/badge/International_Journal_of_Computational_and_Experimental_Science_and_Engineering-2025-blue)
+- Agentic AIOps for Cloud-Native Enterprise Systems: A Governance-Centered Framework for Software Reliability, Security, and Deployment Optimization [[Paper]](https://doi.org/10.63282/3050-9416.ijaibdcms-v7i1p147) ![](https://img.shields.io/badge/International_Journal_of_AI,_BigData,_Computational_and_Management_Studies-2026-blue)
+
+---
+
+## 11. Operational and Domain Workflows
+
+***Link to the survey: Section 12.*** This group covers CI/CD, AIOps, observability, cloud-native deployment, domain applications, and autonomous software delivery. Operational evidence addresses deployment rather than prospective prediction alone.
+
+- Agentic AI in Software Quality Assurance: A Systematic Review of Methods and Impacts [[Paper]](https://www.researchgate.net/publication/399796709) ![](https://img.shields.io/badge/6th_Student_Symposium,_Faculty_of_Computing,_General_Sir_John_Kotelawala_Defence_University-2026-blue)
+- Intelligent Language Systems in Autonomous Software Engineering Pipelines [[Paper]](https://doi.org/10.52783/jisem.v11i1s.14140) ![](https://img.shields.io/badge/Journal_of_Information_Systems_Engineering_and_Management-2026-blue)
+- Agentic AI Frameworks for Autonomous Enterprise Software Development Workflows [[Paper]](https://doi.org/10.63282/3050-9416.ijaibdcms-v6i1p122) ![](https://img.shields.io/badge/International_Journal_of_AI,_BigData,_Computational_and_Management_Studies-2025-blue)
+- Cloud-Native Software Defect Prediction: Leveraging Machine Learning Models in Scalable CI/CD Pipelines [[Paper]](https://doi.org/10.1109/ICESC65114.2025.11212348) ![](https://img.shields.io/badge/2025_6th_International_Conference_on_Electronics_and_Sustainable_Communication_Systems_(ICESC)-2025-blue)
+- Integrating Observability, Defect Prediction, and Decision Intelligence for Reliable AI-Driven Software Systems [[Paper]](https://doi.org/10.63282/3117-5481/aijcst-v6i6p108) ![](https://img.shields.io/badge/American_International_Journal_of_Computer_Science_and_Technology-2024-blue)
+- An Automated AI-Driven Monitoring and Observability Framework for Cloud-Based Data Pipelines by Software Defect Prediction Research [[Paper]](https://doi.org/10.54660/ijmer.2024.5.1.109-112) ![](https://img.shields.io/badge/International_Journal_of_Multidisciplinary_Evolutionary_Research-2024-blue)
+- An AI-Augmented Framework for Continuous Quality in CI/CD Pipelines [[Paper]](https://doi.org/10.32996/jcsts.2025.7.10.47) ![](https://img.shields.io/badge/Journal_of_Computer_Science_and_Technology_Studies-2025-blue)
+- Enhancing the Automotive Software Test Environment Using Continuous Integration and Validation Pipeline [[Paper]](https://doi.org/10.1109/i-PACT58649.2023.10434454) ![](https://img.shields.io/badge/2023_Innovations_in_Power_and_Advanced_Computing_Technologies_(i--PACT)-2023-blue)
+- Predictive Validation of Banking APIs and Transaction Workflows Using Machine Learning-Based Defect Detection Model [[Paper]](https://doi.org/10.63282/3050-9262.ijaidsml-v6i1p133) ![](https://img.shields.io/badge/International_Journal_of_Artificial_Intelligence,_Data_Science,_and_Machine_Learning-2025-blue)
+- AI-Augmented DevOps: Autonomous Software Delivery with Large Language Models [[Paper]](https://doi.org/10.37082/ijirmps.v13.i3.232448) ![](https://img.shields.io/badge/International_Journal_of_Innovative_Research_in_Engineering_&_Multidisciplinary_Physical_Sciences-2025-blue)
+- An Intelligent Framework for Automated Software Testing Using Artificial Intelligence Techniques [[Paper]](https://doi.org/10.54660/ijmfd.2025.6.1.98-104) ![](https://img.shields.io/badge/International_Journal_of_Multidisciplinary_Futuristic_Development-2025-blue)
+- AI driven defect prediction and automated refactoring framework for large scale software systems [[Paper]](https://doi.org/10.30574/ijsra.2025.17.2.3098) ![](https://img.shields.io/badge/International_Journal_of_Science_and_Research_Archive-2025-blue)
+- Enhancing Agile Defect Prediction with Optimized Machine Learning and Feature Selection [[Paper]](https://doi.org/10.29207/resti.v9i4.6713) ![](https://img.shields.io/badge/Jurnal_RESTI_(Rekayasa_Sistem_dan_Teknologi_Informasi)-2025-blue)
+- Architecting Agentic AI for Modern Software Testing: Capabilities, Foundations, and a Proposed Scalable Multi-Agent System for Automated Test Generation [[Paper]](https://doi.org/10.52783/jisem.v10i52s.10768) ![](https://img.shields.io/badge/Journal_of_Information_Systems_Engineering_and_Management-2025-blue)
+- Integrating BDI Cognitive Intelligence in IIoT: A Framework for Advanced Decision-Making in Manufacturing and Policy Development [[Paper]](https://doi.org/10.14569/ijacsa.2025.0160397) ![](https://img.shields.io/badge/International_Journal_of_Advanced_Computer_Science_and_Applications-2025-blue)
+
+---
+
+## 12. Explanation and Governance
+
+***Link to the survey: Sections 11, 13, and 14.*** This group covers explainable AI (SHAP, LIME, BorutaSHAP), interpretability, trust, assurance, and governance. Explanations and governance mechanisms are assessed for whether they support reliable decisions.
+
+- Interpretable Software Defect Prediction from Project Effort and Static Code Metrics [[Paper]](https://doi.org/10.3390/computers13020052) ![](https://img.shields.io/badge/Computers-2024-blue)
+- Agentic AI for Software: thoughts from Software Engineering community [[Paper]](https://arxiv.org/abs/2508.17343v4) ![](https://img.shields.io/badge/arXiv-2025-red)
+- Agentic AI Software Engineers: Programming with Trust [[Paper]](https://doi.org/10.1145/3769314) ![](https://img.shields.io/badge/Communications_of_the_ACM-2026-blue)
+- Attention-Guided Graph Neural Networks with Adaptive Feature Selection for Explainable Software Defect Prediction [[Paper]](https://doi.org/10.19139/soic-2310-5070-2906) ![](https://img.shields.io/badge/Statistics,_Optimization_&_Information_Computing-2025-blue)
+- Characterizing Faults in Agentic AI: A Taxonomy of Types, Symptoms, and Root Causes [[Paper]](https://arxiv.org/abs/2603.06847v2) ![](https://img.shields.io/badge/arXiv-2026-red)
+- A Standard Baseline for Software Defect Prediction: Using Machine Learning and Explainable AI [[Paper]](https://doi.org/10.1109/COMPSAC57700.2023.00278) ![](https://img.shields.io/badge/2023_IEEE_47th_Annual_Computers,_Software,_and_Applications_Conference_(COMPSAC)-2023-blue)
+- Explaining Code Risk in OSS: Towards LLM-Generated Fault Prediction Interpretations [[Paper]](https://doi.org/10.1109/ASEW67777.2025.00046) ![](https://img.shields.io/badge/2025_40th_IEEE%2FACM_International_Conference_on_Automated_Software_Engineering_Workshops_(ASEW)-2025-blue)
+- Explainable AI Framework for Software Defect Prediction [[Paper]](https://doi.org/10.1002/smr.70018) ![](https://img.shields.io/badge/Journal_of_Software:_Evolution_and_Process-2025-blue)
+- Enhancing Software Defect Prediction through Explainable AI: Integrating SHAP and LIME in a Voting Classifier Framework [[Paper]](https://doi.org/10.1109/IDAP64064.2024.10710700) ![](https://img.shields.io/badge/2024_8th_International_Artificial_Intelligence_and_Data_Processing_Symposium_(IDAP)-2024-blue)
+- Explainable AI for Software Defect Prediction with Gradient Boosting Classifier [[Paper]](https://doi.org/10.1109/UBMK55850.2022.9919490) ![](https://img.shields.io/badge/2022_7th_International_Conference_on_Computer_Science_and_Engineering_(UBMK)-2022-blue)
+- A trustworthy hybrid model for transparent software defect prediction: SPAM-XAI [[Paper]](https://doi.org/10.1371/journal.pone.0307112) ![](https://img.shields.io/badge/PLOS_ONE-2024-blue)
+- Comparative Performance Evaluation of Linear, Bagging, and Boosting Models Using BorutaSHAP for Software Defect Prediction on NASA MDP Datasets [[Paper]](https://doi.org/10.52436/1.jutif.2025.6.6.5393) ![](https://img.shields.io/badge/Jurnal_Teknik_Informatika_(Jutif)-2026-blue)
+- Agentic AI: A Comprehensive Survey of Technologies, Applications, and Societal Implications [[Paper]](https://doi.org/10.1109/ACCESS.2025.3585609) ![](https://img.shields.io/badge/IEEE_Access-2025-blue)
+
+---
+
+## 📊 Statistics
 
 | Metric | Count |
 |--------|-------|
 | Categories | 12 |
 | References indexed | 207 |
-| With DOI links | 169 |
 | With arXiv links | 36 |
-| Other publisher links | 2 |
-| Figures | 5 |
-| Themes | 4 |
-| Search window | 2017-2026 |
+| With DOI links | 169 |
+| Code / report links | 0 |
 
 ---
 
-## Methodology
+## 🤖 Contributing
 
-The review is a critical thematic synthesis covering 2017-2026, with earlier foundational works retained where relevant. It combines database searches with backward and forward citation tracing, distinguishes direct SDP evidence from adjacent localisation and repair evidence, and interprets claims within their task definitions, information boundaries, and validation conditions.
-
-- **Selection flow:** 970 identified -> 530 after deduplication -> 250 full-text assessments -> 195 initially retained -> 204 after literature updates -> 207 final bibliography.
-- **Classification:** 4 themes and 12 categories; Prediction and data 70, Representations and adaptation 46, Reasoning and execution 37, Assurance and deployment 54.
-- **Protocol:** the eight research questions, information sources, search window, concept blocks, query templates, inclusion and exclusion criteria, and limitations are documented in [METHODOLOGY.md](METHODOLOGY.md).
+Corrections to links, venue metadata, or categorisation are welcome. Please open an issue or submit a pull request. Proposed additional studies are assessed against the eligibility criteria in [METHODOLOGY.md](METHODOLOGY.md), and should be submitted with a full citation, a stable DOI or arXiv link, and a short note on which category the work informs.
 
 ---
 
-## Contributing
-
-Corrections to links, venue metadata, figure descriptions, or the methodology are welcome. Please open an issue or submit a pull request. Proposed additional studies are assessed against the eligibility criteria in [METHODOLOGY.md](METHODOLOGY.md), and should be submitted with a full citation, a stable DOI or arXiv link, and a short note on which research question and category the work informs.
-
----
-
-## Citation
+## 📖 Citation
 
 If you find this resource useful, please cite the survey:
 
@@ -384,16 +450,23 @@ If you find this resource useful, please cite the survey:
   title   = {Agentic AI for Software Defect Prediction: A Critical Survey},
   author  = {Pandey, Hari Mohan and Trovati, Marcello and Windridge, David and Gong, Yan},
   year    = {2026},
-  note    = {Companion repository: figures, methodology, and reference index}
+  note    = {Companion repository: figures, methodology, and classified reference index}
 }
 ```
 
 ---
 
-## License
+## ⚙ License
 
 Released under the [MIT License](LICENSE). Venue names, titles, and author lists belong to their respective publishers; links point to the canonical public records.
 
 ---
 
-Looking forward to your feedback, contributions, and stars! Please raise any issues or questions [here](https://github.com/profharimohanpandey/Agentic-AI-for-Software-Defect-Prediction/issues).
+## ⭐ Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=profharimohanpandey/Agentic-AI-for-Software-Defect-Prediction&type=Date)](https://star-history.com/#profharimohanpandey/Agentic-AI-for-Software-Defect-Prediction&Date)
+
+---
+
+Looking forward to your feedback, contributions, and stars!
+Please raise any issues or questions [here](https://github.com/profharimohanpandey/Agentic-AI-for-Software-Defect-Prediction/issues).

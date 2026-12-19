@@ -15,7 +15,7 @@ The protocol has four review stages, followed by classification and indexing:
 3. **Title and abstract screening.** Assess relevance to the research questions and apply the inclusion and exclusion criteria.
 4. **Full-text assessment.** Examine technical contributions, empirical evidence, methodological rigour, and claim boundaries.
 5. **Classification.** Assign each retained reference to one primary category in a twelve-category taxonomy under four themes (Section 9).
-6. **Indexing.** Record each entry in the reference table in [README.md](README.md) with a resolved DOI, arXiv, or publisher link.
+6. **Indexing.** Record each entry under its primary category in [README.md](README.md) with a resolved DOI, arXiv, or publisher link.
 
 Backward and forward citation tracing complemented the database searches. The synthesis is qualitative and thematic: the heterogeneity of tasks, datasets, and experimental settings does not support pooled performance estimates.
 
@@ -168,13 +168,13 @@ Complete historical exports and screening decisions are not available in reprodu
 
 ## 11. How to reproduce this index
 
-The reference table in [README.md](README.md) is a deterministic transform of the survey's bibliography:
+The classified bibliography in [README.md](README.md) is a deterministic transform of the survey's bibliography:
 
 1. **Extract.** Parse every bibliography entry and its author, title, venue, year, and identifier fields.
 2. **Normalise.** Derive a clean title, first author surname, venue, and year; strip protective braces and line breaks.
 3. **Resolve links.** Emit `https://doi.org/<doi>` when a DOI is present; otherwise use the publisher or arXiv URL; otherwise derive an arXiv link from the identifier note.
-4. **Emit.** Render the table in [README.md](README.md) in bibliography order, one row per entry.
-5. **Verify.** Run `python scripts/build_readme.py`. It renumbers the reference rows, checks the link labels, and refreshes the badge and Statistics counts in `README.md`. The transformation is idempotent: running it on its own output is a no-op.
+4. **Emit.** Render each entry under its twelve-category heading as an Awesome-list bullet with a resolved link and venue badge.
+5. **Verify.** Run `python scripts/build_readme.py`. It rebuilds every entry's link and venue badge from its canonical parts, regenerates the Contents table with correct GitHub anchors, and refreshes all counts: the header badge, the teaser caption, and the Statistics table. The transformation is idempotent: running it on its own output is a no-op.
 
 ```bash
 python scripts/build_readme.py
